@@ -55,6 +55,16 @@ jobs:
             git push
           fi
 
+      - name: Purge CDN cache
+        if: always()
+        run: |
+          # jsDelivr 默认缓存 12 小时，不清的话别人电视上要等半天才更新
+          for f in single.json multi.json status.json status.md; do
+            code=$(curl -s -o /tmp/purge.out -w '%{http_code}' --max-time 45 \
+              "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/output/$f" || true)
+            echo "purge output/$f -> HTTP ${code}"
+          done
+
       - name: Summary
         if: always()
         run: |
