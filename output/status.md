@@ -1,68 +1,92 @@
-# 源状态 · 2026-12-04 21:11:18
+# 源状态 · 2026-12-04 21:12:46
 
-存活源 28/57 · 合并站点 1212 · 直播 112 · 解析 157 · 掉线站点 55
+存活源 28/57 · 合并站点 1214 · 直播 112 · 解析 157 · 掉线站点 53
+
+## 配置地址（内容完全一致，国内哪条通用哪条）
+
+**单仓** — 发给别人，填完直接有；电视端首选
+
+- `jsDelivr-gcore` https://gcore.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json
+- `jsDelivr-fastly` https://fastly.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json
+- `jsDelivr-cf` https://testingcf.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json
+- `jsDelivr` https://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json
+- `Statically` https://cdn.statically.io/gh/h836219688-lang/tvbox-src/main/output/single.json
+- `gh-proxy` https://gh-proxy.com/https://raw.githubusercontent.com/h836219688-lang/tvbox-src/main/output/single.json
+- `GitHub-raw` https://raw.githubusercontent.com/h836219688-lang/tvbox-src/main/output/single.json
+- `Gitee-镜像` https://gitee.com/h836219688-lang/tvbox-src/raw/main/output/single.json
+
+**多仓** — 自己用，能切源，某个源挂了切下一个
+
+- `jsDelivr-gcore` https://gcore.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/multi.json
+- `jsDelivr-fastly` https://fastly.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/multi.json
+- `jsDelivr-cf` https://testingcf.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/multi.json
+- `jsDelivr` https://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/multi.json
+- `Statically` https://cdn.statically.io/gh/h836219688-lang/tvbox-src/main/output/multi.json
+- `gh-proxy` https://gh-proxy.com/https://raw.githubusercontent.com/h836219688-lang/tvbox-src/main/output/multi.json
+- `GitHub-raw` https://raw.githubusercontent.com/h836219688-lang/tvbox-src/main/output/multi.json
+- `Gitee-镜像` https://gitee.com/h836219688-lang/tvbox-src/raw/main/output/multi.json
 
 本轮自动停用 0 个 · 复活 0 个 · 当前停用 8 个
 
 | 源 | 状态 | 类型 | 站点 | 直播 | 耗时 | 连败 | 备注 |
 |---|---|---|---|---|---|---|---|
-| 肥猫 | ✅ | single | 40 | 1 | 214ms | 0 |  |
-| 王二小 | ✅ | single | 98 | 2 | 1494ms | 0 |  |
-| 老刘备 | ✅ | single | 234 | 3 | 1314ms | 0 |  |
-| 小马 | ✅ | single | 62 | 10 | 162ms | 0 |  |
-| 4K小盒子 | ✅ | single | 53 | 2 | 347ms | 0 |  |
-| 小盒子单仓 | ✅ | single | 54 | 1 | 984ms | 0 |  |
-| 小盒子多仓 | ✅ | multi | 105 | 3 | 356ms | 0 |  |
-| &nbsp;&nbsp;小盒子多仓/🚀小盒子 | ✅ | single | 54 | 1 | 1125ms | 0 |  |
-| &nbsp;&nbsp;小盒子多仓/🐔肥猫 | ❌ | ? | 0 | 0 | 2815ms |  | HTTPError: HTTP Error 404: Not Found |
-| &nbsp;&nbsp;小盒子多仓/🐟 摸 鱼 | ❌ | ? | 0 | 0 | 1011ms | 1 | ValueError: not a config (head='<!doctype html> <html lang=" |
-| &nbsp;&nbsp;小盒子多仓/🍯毒盒 | ❌ | ? | 0 | 0 | 1807ms |  | URLError: <urlopen error [Errno 11001] getaddrinfo failed> |
-| &nbsp;&nbsp;小盒子多仓/🍯PG线路 | ❌ | ? | 0 | 0 | 334ms |  | ValueError: not a config (head='<!DOCTYPE html> <html class= |
-| &nbsp;&nbsp;小盒子多仓/🍯影视仓 | ❌ | ? | 0 | 0 | 2616ms |  | HTTPError: HTTP Error 401: |
-| &nbsp;&nbsp;小盒子多仓/🦆神仙线路 | ❌ | ? | 0 | 0 | 13076ms |  | URLError: <urlopen error [Errno 11001] getaddrinfo failed> |
-| &nbsp;&nbsp;小盒子多仓/🦆俊于 | ✅ | single | 24 | 2 | 99ms | 0 |  |
-| &nbsp;&nbsp;小盒子多仓/😹影视资源 | ❌ | ? | 0 | 0 | 207ms |  | ValueError: not a config (head='<!DOCTYPE html> <html><head> |
-| &nbsp;&nbsp;小盒子多仓/😹玄珠 | ❌ | ? | 0 | 0 | 2123ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;小盒子多仓/😹吾爱 | ❌ | ? | 0 | 0 | 21869ms |  | RemoteDisconnected: Remote end closed connection without res |
-| &nbsp;&nbsp;小盒子多仓/😹动漫城 | ✅ | single | 27 | 0 | 144ms |  |  |
-| 拾光多仓 | ✅ | multi | 519 | 40 | 507ms | 0 |  |
-| &nbsp;&nbsp;拾光多仓/SVIP📚在线 | ✅ | single | 246 | 20 | 1427ms |  |  |
-| &nbsp;&nbsp;拾光多仓/备用📚在线 | ❌ | ? | 0 | 0 | 13082ms |  | URLError: <urlopen error [Errno 11001] getaddrinfo failed> |
-| &nbsp;&nbsp;拾光多仓/VIP📚在线 | ✅ | single | 246 | 20 | 873ms |  |  |
-| &nbsp;&nbsp;拾光多仓/小米📚在线 | ❌ | ? | 0 | 0 | 13072ms |  | URLError: <urlopen error [Errno 11002] getaddrinfo failed> |
-| &nbsp;&nbsp;拾光多仓/动漫城📚在线 | ✅ | single | 27 | 0 | 788ms |  |  |
-| &nbsp;&nbsp;拾光多仓/喵影视📚在线 | ❌ | ? | 0 | 0 | 3773ms |  | HTTPError: HTTP Error 404: Not Found |
-| &nbsp;&nbsp;拾光多仓/小脑斧📚在线 | ❌ | ? | 0 | 0 | 2313ms |  | HTTPError: HTTP Error 401: |
-| &nbsp;&nbsp;拾光多仓/小虎斑📚在线 | ❌ | ? | 0 | 0 | 7412ms |  | RemoteDisconnected: Remote end closed connection without res |
-| &nbsp;&nbsp;拾光多仓/潇洒📚在线 | ❌ | ? | 0 | 0 | 2201ms |  | HTTPError: HTTP Error 404: |
-| &nbsp;&nbsp;拾光多仓/肥猫📚在线 | ❌ | ? | 0 | 0 | 1296ms |  | ValueError: not a config (head='<html> <head ><style>*{margi |
-| &nbsp;&nbsp;拾光多仓/欧歌📚在线 | ❌ | ? | 0 | 0 | 5445ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;拾光多仓/乐哥📚在线 | ❌ | ? | 0 | 0 | 13078ms |  | URLError: <urlopen error [Errno 11001] getaddrinfo failed> |
-| 挺好分享 | ✅ | multi | 48 | 7 | 253ms | 0 |  |
-| &nbsp;&nbsp;挺好分享/📛挺好分享 | ✅ | single | 48 | 7 | 223ms | 0 |  |
-| &nbsp;&nbsp;挺好分享/🍳挺好丨讴歌线路 | ❌ | ? | 0 | 0 | 5845ms | 5 | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;挺好分享/🐯小虎斑线路 | ❌ | ? | 0 | 0 | 6733ms |  | RemoteDisconnected: Remote end closed connection without res |
-| &nbsp;&nbsp;挺好分享/🚀One线路 | ❌ | ? | 0 | 0 | 848ms |  | ValueError: not a config (head='<!-- 476740200641 --> <!DOCT |
-| &nbsp;&nbsp;挺好分享/🚀南风线路 | ❌ | ? | 0 | 0 | 21859ms |  | URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] |
-| &nbsp;&nbsp;挺好分享/🚀刘伟线路 | ❌ | ? | 0 | 0 | 376ms |  | ValueError: not a config (head='<!DOCTYPE html> <html class= |
-| &nbsp;&nbsp;挺好分享/🚀剪影线路 | ❌ | ? | 0 | 0 | 356ms |  | ValueError: not a config (head='<!DOCTYPE html> <html class= |
-| &nbsp;&nbsp;挺好分享/🚀讴歌线路 | ❌ | ? | 0 | 0 | 888ms |  | ValueError: not a config (head='<html> <head> <meta charset= |
-| &nbsp;&nbsp;挺好分享/🚀小虎斑线 | ❌ | ? | 0 | 0 | 13075ms |  | URLError: <urlopen error [Errno 11001] getaddrinfo failed> |
-| &nbsp;&nbsp;挺好分享/🚀小米线路 | ❌ | ? | 0 | 0 | 2350ms |  | HTTPError: HTTP Error 404: Not Found |
-| &nbsp;&nbsp;挺好分享/🚀王二小线 | ❌ | ? | 0 | 0 | 7361ms |  | RemoteDisconnected: Remote end closed connection without res |
-| &nbsp;&nbsp;挺好分享/🚀潇洒专线 | ❌ | ? | 0 | 0 | 2117ms |  | HTTPError: HTTP Error 404: |
-| 科技长青 | ✅ | single | 72 | 0 | 244ms | 0 |  |
-| 动漫城 | ✅ | single | 27 | 0 | 195ms | 0 |  |
-| 俊于 | ✅ | single | 24 | 2 | 101ms | 0 |  |
-| 挺好分享直链 | ✅ | single | 48 | 7 | 215ms | 0 |  |
-| cluntop箱 | ✅ | single | 101 | 17 | 1087ms | 0 |  |
-| cluntop娱乐 | ✅ | single | 87 | 40 | 890ms | 0 |  |
-| cluntop-JS | ✅ | single | 37 | 5 | 489ms | 0 |  |
-| cluntop-AA | ✅ | single | 30 | 5 | 359ms | 0 |  |
-| 五源v18 | ✅ | single | 55 | 2 | 1034ms | 0 |  |
-| no7ren-0513 | ✅ | single | 55 | 2 | 360ms | 0 |  |
-| WKC验活池 | ✅ | single | 45 | 4 | 723ms | 0 |  |
-| WKC备线 | ✅ | single | 45 | 4 | 752ms | 0 |  |
+| 肥猫 | ✅ | single | 40 | 1 | 742ms | 0 |  |
+| 王二小 | ✅ | single | 98 | 2 | 296ms | 0 |  |
+| 老刘备 | ✅ | single | 234 | 3 | 256ms | 0 |  |
+| 小马 | ✅ | single | 62 | 10 | 1302ms | 0 |  |
+| 4K小盒子 | ✅ | single | 53 | 2 | 200ms | 0 |  |
+| 小盒子单仓 | ✅ | single | 54 | 1 | 374ms | 0 |  |
+| 小盒子多仓 | ✅ | multi | 105 | 3 | 369ms | 0 |  |
+| &nbsp;&nbsp;小盒子多仓/🚀小盒子 | ✅ | single | 54 | 1 | 371ms | 0 |  |
+| &nbsp;&nbsp;小盒子多仓/🐔肥猫 | ❌ | ? | 0 | 0 | 2655ms |  | HTTPError: HTTP Error 404: Not Found |
+| &nbsp;&nbsp;小盒子多仓/🐟 摸 鱼 | ❌ | ? | 0 | 0 | 828ms | 1 | ValueError: not a config (head='<!doctype html> <html data-d |
+| &nbsp;&nbsp;小盒子多仓/🍯毒盒 | ❌ | ? | 0 | 0 | 2551ms |  | URLError: <urlopen error [Errno -5] No address associated wi |
+| &nbsp;&nbsp;小盒子多仓/🍯PG线路 | ❌ | ? | 0 | 0 | 4454ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;小盒子多仓/🍯影视仓 | ❌ | ? | 0 | 0 | 3912ms |  | HTTPError: HTTP Error 401: |
+| &nbsp;&nbsp;小盒子多仓/🦆神仙线路 | ❌ | ? | 0 | 0 | 2973ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;小盒子多仓/🦆俊于 | ✅ | single | 24 | 2 | 699ms | 0 |  |
+| &nbsp;&nbsp;小盒子多仓/😹影视资源 | ❌ | ? | 0 | 0 | 396ms |  | ValueError: not a config (head='<!DOCTYPE html> <html><head> |
+| &nbsp;&nbsp;小盒子多仓/😹玄珠 | ❌ | ? | 0 | 0 | 3081ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;小盒子多仓/😹吾爱 | ❌ | ? | 0 | 0 | 42887ms |  | URLError: <urlopen error timed out> |
+| &nbsp;&nbsp;小盒子多仓/😹动漫城 | ✅ | single | 27 | 0 | 845ms |  |  |
+| 拾光多仓 | ✅ | multi | 519 | 40 | 367ms | 0 |  |
+| &nbsp;&nbsp;拾光多仓/SVIP📚在线 | ✅ | single | 246 | 20 | 159ms |  |  |
+| &nbsp;&nbsp;拾光多仓/备用📚在线 | ❌ | ? | 0 | 0 | 2063ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;拾光多仓/VIP📚在线 | ✅ | single | 246 | 20 | 260ms |  |  |
+| &nbsp;&nbsp;拾光多仓/小米📚在线 | ❌ | ? | 0 | 0 | 40993ms |  | URLError: <urlopen error [Errno -3] Temporary failure in nam |
+| &nbsp;&nbsp;拾光多仓/动漫城📚在线 | ✅ | single | 27 | 0 | 729ms |  |  |
+| &nbsp;&nbsp;拾光多仓/喵影视📚在线 | ❌ | ? | 0 | 0 | 2052ms |  | HTTPError: HTTP Error 404: Not Found |
+| &nbsp;&nbsp;拾光多仓/小脑斧📚在线 | ❌ | ? | 0 | 0 | 3667ms |  | HTTPError: HTTP Error 401: |
+| &nbsp;&nbsp;拾光多仓/小虎斑📚在线 | ❌ | ? | 0 | 0 | 2445ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
+| &nbsp;&nbsp;拾光多仓/潇洒📚在线 | ❌ | ? | 0 | 0 | 2648ms |  | HTTPError: HTTP Error 502: Bad Gateway |
+| &nbsp;&nbsp;拾光多仓/肥猫📚在线 | ❌ | ? | 0 | 0 | 522ms |  | ValueError: not a config (head='<html> <head ><style>*{margi |
+| &nbsp;&nbsp;拾光多仓/欧歌📚在线 | ❌ | ? | 0 | 0 | 5110ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;拾光多仓/乐哥📚在线 | ❌ | ? | 0 | 0 | 1966ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| 挺好分享 | ✅ | multi | 48 | 7 | 2021ms | 0 |  |
+| &nbsp;&nbsp;挺好分享/📛挺好分享 | ✅ | single | 48 | 7 | 1385ms | 0 |  |
+| &nbsp;&nbsp;挺好分享/🍳挺好丨讴歌线路 | ❌ | ? | 0 | 0 | 6082ms | 5 | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;挺好分享/🐯小虎斑线路 | ❌ | ? | 0 | 0 | 3952ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
+| &nbsp;&nbsp;挺好分享/🚀One线路 | ❌ | ? | 0 | 0 | 1068ms |  | ValueError: not a config (head='<!-- 423682509324 --> <!DOCT |
+| &nbsp;&nbsp;挺好分享/🚀南风线路 | ❌ | ? | 0 | 0 | 3102ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;挺好分享/🚀刘伟线路 | ❌ | ? | 0 | 0 | 4219ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;挺好分享/🚀剪影线路 | ❌ | ? | 0 | 0 | 4220ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;挺好分享/🚀讴歌线路 | ❌ | ? | 0 | 0 | 387ms |  | ValueError: not a config (head='<html> <head> <meta charset= |
+| &nbsp;&nbsp;挺好分享/🚀小虎斑线 | ❌ | ? | 0 | 0 | 2592ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;挺好分享/🚀小米线路 | ❌ | ? | 0 | 0 | 2377ms |  | HTTPError: HTTP Error 404: Not Found |
+| &nbsp;&nbsp;挺好分享/🚀王二小线 | ❌ | ? | 0 | 0 | 574ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
+| &nbsp;&nbsp;挺好分享/🚀潇洒专线 | ❌ | ? | 0 | 0 | 33260ms |  | HTTPError: HTTP Error 502: Bad Gateway |
+| 科技长青 | ✅ | single | 72 | 0 | 505ms | 0 |  |
+| 动漫城 | ✅ | single | 27 | 0 | 1281ms | 0 |  |
+| 俊于 | ✅ | single | 24 | 2 | 701ms | 0 |  |
+| 挺好分享直链 | ✅ | single | 48 | 7 | 1228ms | 0 |  |
+| cluntop箱 | ✅ | single | 101 | 17 | 55ms | 0 |  |
+| cluntop娱乐 | ✅ | single | 87 | 40 | 49ms | 0 |  |
+| cluntop-JS | ✅ | single | 37 | 5 | 50ms | 0 |  |
+| cluntop-AA | ✅ | single | 30 | 5 | 47ms | 0 |  |
+| 五源v18 | ✅ | single | 55 | 2 | 109ms | 0 |  |
+| no7ren-0513 | ✅ | single | 55 | 2 | 51ms | 0 |  |
+| WKC验活池 | ✅ | single | 45 | 4 | 102ms | 0 |  |
+| WKC备线 | ✅ | single | 45 | 4 | 74ms | 0 |  |
 
 ## 已停用（连续失败达到阈值，每 24 小时复检一次）
 
