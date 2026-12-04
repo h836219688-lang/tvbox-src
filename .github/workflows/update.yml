@@ -1,0 +1,65 @@
+name: update-tvbox-sources
+
+on:
+  schedule:
+    # 每 6 小时跑一次（UTC，北京时间 +8）
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'config/**'
+      - 'scripts/**'
+      - '.github/workflows/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Aggregate
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: |
+          python scripts/aggregate.py \
+            -c config/sources.json \
+            -o output \
+            --timeout 10 \
+            --retries 1 \
+            --jobs 24 \
+            --probe-sites \
+            --probe-timeout 5 \
+            --max-sites 1500
+
+      - name: Commit output
+        run: |
+          git config user.name  "tvbox-bot"
+          git config user.email "tvbox-bot@users.noreply.github.com"
+          git add output
+          if git diff --staged --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: refresh sources $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## 本次结果"
+            echo
+            cat output/status.md 2>/dev/null || echo "无 status.md"
+          } >> "$GITHUB_STEP_SUMMARY"

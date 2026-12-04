@@ -1,0 +1,7 @@
+{
+  "urls": [
+    { "name": "源A", "url": "http://127.0.0.1:8899/a.json" },
+    { "name": "源B", "url": "http://127.0.0.1:8899/b.json" },
+    { "name": "坏源", "url": "http://127.0.0.1:8899/html.txt" }
+  ]
+}

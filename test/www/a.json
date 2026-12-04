@@ -1,0 +1,16 @@
+{
+  "spider": "http://js.源A.com/spider.jar;md5;aaaa",
+  "wallpaper": "http://img.a/1.jpg",
+  "sites": [
+    { "key": "csp_AppysV2", "name": "APPYS", "type": 3, "api": "csp_AppysV2", "ext": "http://a/ext" },
+    { "key": "dytt", "name": "电影天堂", "type": 1, "api": "http://api.127001a.com/api.php/provide/vod/" },
+    { "key": "libvio", "name": "LIBVIO", "type": 1, "api": "http://api.127001a.com/api.php/provide/vod/" }
+  ],
+  "lives": [
+    { "name": "CCTV1", "url": "http://live.a/1.m3u8" }
+  ],
+  "parses": [
+    { "name": "Web", "type": 1, "url": "https://jx.a.com/?url=" }
+  ],
+  "flags": ["youku", "qq"]
+}

@@ -1,0 +1,9 @@
+{
+  "sources": [
+    { "name": "多仓", "url": "http://127.0.0.1:8899/multi.json", "enabled": true },
+    { "name": "单仓A", "url": "http://127.0.0.1:8899/a.json", "enabled": true },
+    { "name": "base64源", "url": "http://127.0.0.1:8899/c.b64.txt", "enabled": true },
+    { "name": "坏源", "url": "http://127.0.0.1:8899/html.txt", "enabled": true },
+    { "name": "死链", "url": "http://127.0.0.1:9/none.json", "enabled": true }
+  ]
+}
