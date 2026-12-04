@@ -547,7 +547,7 @@ def render_md(nodes: list[dict], stat: dict, state: dict | None = None,
              f"合并站点 {stat['sites']} · 直播 {stat['lives']} · 解析 {stat['parses']} · "
              f"掉线站点 {stat['dead_sites']}", ""]
     if endpoints:
-        PICK = ("gh-proxy", "jsDelivr", "jsDelivr-gcore", "Statically")  # gh-proxy 无缓存，最准
+        PICK = ("jsDelivr-gcore", "jsDelivr", "Statically", "gh-proxy")
         heads = {"精简": "**精简版** — 只留实测能出数据的直连站，开 App 最快，电视端推荐这个",
                  "单仓": "**单仓** — 全量 1200+ 站，片源最全",
                  "多仓": "**多仓** — 20 个独立源，App 内可切换"}

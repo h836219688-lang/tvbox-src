@@ -1,56 +1,56 @@
 {
   "https://6296.kstore.vip/facat.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://d.kstore.dev/download/9280/wex.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://raw.liucn.cc/box/m.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://szyyds.cn/tv/x.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "http://xhztv.top/4k.json": {
-    "fails": 1,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:08:52",
-    "last_error": "RemoteDisconnected: Remote end closed connection without response"
+    "fails": 0,
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
+    "last_error": ""
   },
   "http://xhztv.top/xhz": {
-    "fails": 1,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:08:52",
-    "last_error": "RemoteDisconnected: Remote end closed connection without response"
+    "fails": 0,
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
+    "last_error": ""
   },
   "http://xhztv.top/dc": {
-    "fails": 1,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:08:52",
-    "last_error": "RemoteDisconnected: Remote end closed connection without response"
+    "fails": 0,
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
+    "last_error": ""
   },
   "http://xmbjm.fh4u.org/dc.txt": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "http://ztha.top/TVBox/GYCK.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "http://tv.nxog.top/m": {
@@ -67,8 +67,8 @@
   },
   "https://13413.kstore.space/tv/changqing.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://tv.youdu.fan:666": {
@@ -97,20 +97,20 @@
   },
   "http://www.yingm.cc/dm/dm.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "http://home.jundie.top:81/top98.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://ztha.top/TVBox/thdjk.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "http://xn--ihqu10cn4c.xn--v4q818bf34b.top": {
@@ -127,50 +127,50 @@
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/js/aa.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/gaijinxiang/wmz-five-src/main/src/config-v18.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/no7ren/tvbox/main/0513.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/WKC0001/source-monitor/main/output/api.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   },
   "https://cdn.jsdelivr.net/gh/WKC0001/source-monitor@main/output/api.json": {
     "fails": 0,
-    "last_attempt": 1796390492,
-    "last_ok": "2026-12-04 21:21:32",
+    "last_attempt": 1796391174,
+    "last_ok": "2026-12-04 21:32:54",
     "last_error": ""
   }
 }

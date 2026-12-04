@@ -1,1 +1,0 @@
-{"spider":"","sites":[{"key":"电影天堂__3","name":"影视 | 电影天堂","type":1,"api":"http://caiji.dyttzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"playerType":2},{"key":"新浪资源","name":"新浪资源(切)","type":1,"api":"http://api.xinlangapi.com/xinlangapi.php/provide/vod/","searchable":1,"quickSearch":1}],"lives":[],"parses":[],"flags":[]}
