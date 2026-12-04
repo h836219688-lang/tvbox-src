@@ -56,6 +56,8 @@ def main() -> int:
     ap.add_argument("--timeout", type=float, default=7)
     ap.add_argument("--jobs", type=int, default=24)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--strict", action="store_true",
+                    help="严格模式：站内只要出现成人分类就整站删除（搜索/最新也不会漏）")
     a = ap.parse_args()
 
     files = a.files or ["output/single.json", "output/single-lite.json"]
@@ -102,8 +104,9 @@ def main() -> int:
                         "女优", "偷拍", "禁片", "麻豆", "AV", "自慰", "人妻", "熟女", "巨乳",
                         "强奸", "乱伦", "性爱", "探花", "黑料", "素人", "换脸", "主播"])]
                 ratio = len(bad) / len(cl)
-                if bad and ratio >= DROP_RATIO:
-                    dropped.append((s.get("name"), f"纯成人站（{len(bad)}/{len(cl)} 分类）"))
+                if bad and (a.strict or ratio >= DROP_RATIO):
+                    why = ("含成人分类" if a.strict else "纯成人站")
+                    dropped.append((s.get("name"), f"{why}（{len(bad)}/{len(cl)} 分类）"))
                     continue
                 if bad:
                     good = [c for c in cl if c not in bad]

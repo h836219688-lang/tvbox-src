@@ -57,6 +57,11 @@ jobs:
           python scripts/filter_adult.py output/single.json output/single-lite.json \
             --timeout 7 --jobs 24
 
+      - name: Verify playback + attach Referer header
+        run: |
+          python scripts/verify_play.py output/single-lite.json output/single-clean.json \
+            --timeout 8 --jobs 16
+
       - name: Commit output
         if: always()
         run: |
@@ -84,7 +89,7 @@ jobs:
         if: always()
         run: |
           # jsDelivr 默认缓存 12 小时，不清的话别人电视上要等半天才更新
-          for f in single-lite.json single.json multi.json status.json status.md; do
+          for f in single-lite.json single-lite-play.json single-clean.json single.json multi.json status.json status.md; do
             code=$(curl -s -o /tmp/purge.out -w '%{http_code}' --max-time 45 \
               "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/output/$f" || true)
             echo "purge output/$f -> HTTP ${code}"
