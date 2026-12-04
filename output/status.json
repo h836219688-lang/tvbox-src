@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04 20:33:11",
+  "updated": "2026-12-04 20:35:00",
   "summary": {
-    "sources_ok": 20,
+    "sources_ok": 21,
     "sources_total": 27,
-    "primary_spider": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
-    "sites": 977,
-    "lives": 92,
-    "parses": 145,
-    "dead_sites": 45
+    "primary_spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar",
+    "sites": 1218,
+    "lives": 112,
+    "parses": 157,
+    "dead_sites": 49
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
       "sites": 40,
       "lives": 1,
       "parses": 4,
-      "ms": 218,
+      "ms": 749,
       "error": "",
       "children": []
     },
@@ -30,7 +30,7 @@
       "sites": 98,
       "lives": 2,
       "parses": 4,
-      "ms": 1213,
+      "ms": 591,
       "error": "",
       "children": []
     },
@@ -42,7 +42,7 @@
       "sites": 234,
       "lives": 3,
       "parses": 27,
-      "ms": 991,
+      "ms": 173,
       "error": "",
       "children": []
     },
@@ -54,7 +54,7 @@
       "sites": 62,
       "lives": 10,
       "parses": 40,
-      "ms": 165,
+      "ms": 3955,
       "error": "",
       "children": []
     },
@@ -66,7 +66,7 @@
       "sites": 53,
       "lives": 2,
       "parses": 17,
-      "ms": 1019,
+      "ms": 2234,
       "error": "",
       "children": []
     },
@@ -78,7 +78,7 @@
       "sites": 54,
       "lives": 1,
       "parses": 6,
-      "ms": 1206,
+      "ms": 2407,
       "error": "",
       "children": []
     },
@@ -90,7 +90,7 @@
       "sites": 105,
       "lives": 3,
       "parses": 41,
-      "ms": 666,
+      "ms": 2408,
       "error": "",
       "children": [
         {
@@ -101,7 +101,7 @@
           "sites": 54,
           "lives": 1,
           "parses": 6,
-          "ms": 866,
+          "ms": 505,
           "error": "",
           "children": []
         },
@@ -113,7 +113,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1112,
+          "ms": 2982,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -125,8 +125,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1657,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-design-theme=\"edit",
+          "ms": 715,
+          "error": "ValueError: not a config (head='<!doctype html> <html data-design-theme=\"orbit\" lang=\"zh-C",
           "children": []
         },
         {
@@ -137,8 +137,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 731,
-          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
+          "ms": 2144,
+          "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
           "children": []
         },
         {
@@ -149,8 +149,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 379,
-          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
+          "ms": 5093,
+          "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
         {
@@ -161,7 +161,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 919,
+          "ms": 3346,
           "error": "HTTPError: HTTP Error 401:",
           "children": []
         },
@@ -173,8 +173,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 11826,
-          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "ms": 5954,
+          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
         {
@@ -185,7 +185,7 @@
           "sites": 24,
           "lives": 2,
           "parses": 15,
-          "ms": 81,
+          "ms": 808,
           "error": "",
           "children": []
         },
@@ -197,7 +197,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 634,
+          "ms": 397,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html><head> <meta name=\"robots\" content=\"",
           "children": []
         },
@@ -209,7 +209,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 952,
+          "ms": 2757,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -221,8 +221,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 11401,
-          "error": "RemoteDisconnected: Remote end closed connection without response",
+          "ms": 42666,
+          "error": "URLError: <urlopen error timed out>",
           "children": []
         },
         {
@@ -233,7 +233,7 @@
           "sites": 27,
           "lives": 0,
           "parses": 20,
-          "ms": 114,
+          "ms": 780,
           "error": "",
           "children": []
         }
@@ -242,14 +242,159 @@
     {
       "name": "拾光多仓",
       "url": "http://xmbjm.fh4u.org/dc.txt",
-      "ok": false,
-      "kind": "?",
-      "sites": 0,
-      "lives": 0,
-      "parses": 0,
-      "ms": 20624,
-      "error": "TimeoutError: timed out",
-      "children": []
+      "ok": true,
+      "kind": "multi",
+      "sites": 519,
+      "lives": 40,
+      "parses": 72,
+      "ms": 520,
+      "error": "",
+      "children": [
+        {
+          "name": "拾光多仓/SVIP📚在线",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+          "ok": true,
+          "kind": "single",
+          "sites": 246,
+          "lives": 20,
+          "parses": 26,
+          "ms": 161,
+          "error": "",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/备用📚在线",
+          "url": "https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 2094,
+          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/VIP📚在线",
+          "url": "https://jiekou.netlify.app/svip.json",
+          "ok": true,
+          "kind": "single",
+          "sites": 246,
+          "lives": 20,
+          "parses": 26,
+          "ms": 108,
+          "error": "",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/小米📚在线",
+          "url": "http://miqk.cc/小米/DEMO.json",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 41040,
+          "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/动漫城📚在线",
+          "url": "https://www.yingm.cc/dm/dm.json",
+          "ok": true,
+          "kind": "single",
+          "sites": 27,
+          "lives": 0,
+          "parses": 20,
+          "ms": 713,
+          "error": "",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/喵影视📚在线",
+          "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 1979,
+          "error": "HTTPError: HTTP Error 404: Not Found",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/小脑斧📚在线",
+          "url": "https://6492.kstore.space/xnf/xnf.json",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 3536,
+          "error": "HTTPError: HTTP Error 401:",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/小虎斑📚在线",
+          "url": "http://hb.小虎斑.site:25252/仅供测试",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 3212,
+          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/潇洒📚在线",
+          "url": "https://9877.kstore.space/AnotherD/api.json",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 2426,
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/肥猫📚在线",
+          "url": "http://肥猫.com",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 565,
+          "error": "ValueError: not a config (head='<html> <head ><style>*{margin: 0; padding: 0;}</style><met",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/欧歌📚在线",
+          "url": "https://欧歌.v.nxog.top/m/",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 4591,
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "children": []
+        },
+        {
+          "name": "拾光多仓/乐哥📚在线",
+          "url": "https://乐哥.xyz/TV/Zy.json",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 1904,
+          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "children": []
+        }
+      ]
     },
     {
       "name": "挺好分享",
@@ -259,7 +404,7 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 1075,
+      "ms": 1766,
       "error": "",
       "children": [
         {
@@ -270,7 +415,7 @@
           "sites": 48,
           "lives": 7,
           "parses": 0,
-          "ms": 200,
+          "ms": 1500,
           "error": "",
           "children": []
         },
@@ -282,7 +427,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2558,
+          "ms": 5422,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -294,8 +439,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 3030,
-          "error": "RemoteDisconnected: Remote end closed connection without response",
+          "ms": 4306,
+          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
           "children": []
         },
         {
@@ -306,8 +451,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5264,
-          "error": "ValueError: not a config (head='<!-- 583431027792 --> <!DOCTYPE html> <html lang=\"en\"> <he",
+          "ms": 1632,
+          "error": "ValueError: not a config (head='<!-- 606226162586 --> <!DOCTYPE html> <html lang=\"en\"> <he",
           "children": []
         },
         {
@@ -318,8 +463,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 10697,
-          "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
+          "ms": 2613,
+          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
         {
@@ -330,8 +475,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 396,
-          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
+          "ms": 4767,
+          "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
         {
@@ -342,8 +487,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 366,
-          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
+          "ms": 4926,
+          "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
         {
@@ -354,7 +499,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 506,
+          "ms": 441,
           "error": "ValueError: not a config (head='<html> <head> <meta charset=\"UTF-8\"> <title>装歌API</t')",
           "children": []
         },
@@ -366,8 +511,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 11803,
-          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
+          "ms": 2235,
+          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
         {
@@ -378,7 +523,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 819,
+          "ms": 2277,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -390,8 +535,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 3199,
-          "error": "RemoteDisconnected: Remote end closed connection without response",
+          "ms": 2728,
+          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
           "children": []
         },
         {
@@ -402,8 +547,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1217,
-          "error": "HTTPError: HTTP Error 404:",
+          "ms": 22802,
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
           "children": []
         }
       ]
@@ -416,7 +561,7 @@
       "sites": 0,
       "lives": 0,
       "parses": 0,
-      "ms": 1587,
+      "ms": 4041,
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "children": []
     },
@@ -428,8 +573,8 @@
       "sites": 0,
       "lives": 0,
       "parses": 0,
-      "ms": 11778,
-      "error": "HTTPError: HTTP Error 502: Bad Gateway",
+      "ms": 2090,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
       "children": []
     },
     {
@@ -440,7 +585,7 @@
       "sites": 72,
       "lives": 0,
       "parses": 0,
-      "ms": 212,
+      "ms": 521,
       "error": "",
       "children": []
     },
@@ -452,8 +597,8 @@
       "sites": 0,
       "lives": 0,
       "parses": 0,
-      "ms": 5305,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
+      "ms": 3136,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>",
       "children": []
     },
     {
@@ -464,8 +609,8 @@
       "sites": 0,
       "lives": 0,
       "parses": 0,
-      "ms": 11789,
-      "error": "HTTPError: HTTP Error 502: Bad Gateway",
+      "ms": 1882,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
       "children": []
     },
     {
@@ -476,7 +621,7 @@
       "sites": 0,
       "lives": 0,
       "parses": 0,
-      "ms": 570,
+      "ms": 140,
       "error": "ValueError: not a config (head='<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"",
       "children": []
     },
@@ -488,8 +633,8 @@
       "sites": 0,
       "lives": 0,
       "parses": 0,
-      "ms": 5091,
-      "error": "no urls[] and no sites[]",
+      "ms": 11218,
+      "error": "ValueError: empty body",
       "children": []
     },
     {
@@ -500,7 +645,7 @@
       "sites": 27,
       "lives": 0,
       "parses": 20,
-      "ms": 1621,
+      "ms": 1363,
       "error": "",
       "children": []
     },
@@ -512,7 +657,7 @@
       "sites": 24,
       "lives": 2,
       "parses": 15,
-      "ms": 96,
+      "ms": 1026,
       "error": "",
       "children": []
     },
@@ -524,7 +669,7 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 308,
+      "ms": 994,
       "error": "",
       "children": []
     },
@@ -536,7 +681,7 @@
       "sites": 101,
       "lives": 17,
       "parses": 21,
-      "ms": 500,
+      "ms": 230,
       "error": "",
       "children": []
     },
@@ -548,7 +693,7 @@
       "sites": 87,
       "lives": 40,
       "parses": 1,
-      "ms": 829,
+      "ms": 136,
       "error": "",
       "children": []
     },
@@ -560,7 +705,7 @@
       "sites": 37,
       "lives": 5,
       "parses": 21,
-      "ms": 786,
+      "ms": 117,
       "error": "",
       "children": []
     },
@@ -572,7 +717,7 @@
       "sites": 30,
       "lives": 5,
       "parses": 21,
-      "ms": 499,
+      "ms": 95,
       "error": "",
       "children": []
     },
@@ -584,7 +729,7 @@
       "sites": 55,
       "lives": 2,
       "parses": 2,
-      "ms": 354,
+      "ms": 130,
       "error": "",
       "children": []
     },
@@ -596,7 +741,7 @@
       "sites": 55,
       "lives": 2,
       "parses": 0,
-      "ms": 499,
+      "ms": 87,
       "error": "",
       "children": []
     },
@@ -608,7 +753,7 @@
       "sites": 45,
       "lives": 4,
       "parses": 0,
-      "ms": 532,
+      "ms": 160,
       "error": "",
       "children": []
     },
@@ -620,7 +765,7 @@
       "sites": 45,
       "lives": 4,
       "parses": 0,
-      "ms": 520,
+      "ms": 129,
       "error": "",
       "children": []
     }
