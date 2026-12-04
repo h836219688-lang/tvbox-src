@@ -29,19 +29,19 @@
       "name": "4K小盒子",
       "url": "http://xhztv.top/4k.json",
       "enabled": true,
-      "fails": 1
+      "fails": 0
     },
     {
       "name": "小盒子单仓",
       "url": "http://xhztv.top/xhz",
       "enabled": true,
-      "fails": 1
+      "fails": 0
     },
     {
       "name": "小盒子多仓",
       "url": "http://xhztv.top/dc",
       "enabled": true,
-      "fails": 1
+      "fails": 0
     },
     {
       "name": "拾光多仓",
