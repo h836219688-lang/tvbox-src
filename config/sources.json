@@ -58,14 +58,18 @@
     {
       "name": "讴歌",
       "url": "http://tv.nxog.top/m/",
-      "enabled": true,
-      "fails": 4
+      "enabled": false,
+      "fails": 5,
+      "disabled_at": "2026-12-04 21:01:30",
+      "disabled_reason": "连续 5 次失败 · HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "name": "巧技",
       "url": "http://cdn.qiaoji8.com/tvbox.json",
-      "enabled": true,
-      "fails": 4
+      "enabled": false,
+      "fails": 5,
+      "disabled_at": "2026-12-04 21:01:30",
+      "disabled_reason": "连续 5 次失败 · URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
     },
     {
       "name": "科技长青",
@@ -76,26 +80,34 @@
     {
       "name": "毒盒",
       "url": "https://tv.youdu.fan:666",
-      "enabled": true,
-      "fails": 4
+      "enabled": false,
+      "fails": 5,
+      "disabled_at": "2026-12-04 21:01:30",
+      "disabled_reason": "连续 5 次失败 · URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
     },
     {
       "name": "饭太硬",
       "url": "http://www.xn--sss604efuw.xyz/tv",
-      "enabled": true,
-      "fails": 4
+      "enabled": false,
+      "fails": 5,
+      "disabled_at": "2026-12-04 21:01:30",
+      "disabled_reason": "连续 5 次失败 · URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
     },
     {
       "name": "饭太硬备用",
       "url": "http://饭太硬.top/tv",
-      "enabled": true,
-      "fails": 4
+      "enabled": false,
+      "fails": 5,
+      "disabled_at": "2026-12-04 21:01:30",
+      "disabled_reason": "连续 5 次失败 · ValueError: not a config (head='<!doctype html><html lang=\"en\"><head><"
     },
     {
       "name": "春盈天下",
       "url": "https://wds.ecsxs.com/230864.json",
-      "enabled": true,
-      "fails": 4
+      "enabled": false,
+      "fails": 5,
+      "disabled_at": "2026-12-04 21:01:30",
+      "disabled_reason": "连续 5 次失败 · no urls[] and no sites[]"
     },
     {
       "name": "动漫城",
