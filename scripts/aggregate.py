@@ -507,7 +507,8 @@ def build_multi(nodes: list[dict]) -> dict:
     return {"urls": [{"name": x["name"], "url": x["url"]} for x in urls]}
 
 
-def render_md(nodes: list[dict], stat: dict) -> str:
+def render_md(nodes: list[dict], stat: dict, state: dict | None = None,
+              entries: list[dict] | None = None) -> str:
     flat = []
     def walk(n, depth=0):
         flat.append((n, depth))
@@ -515,17 +516,121 @@ def render_md(nodes: list[dict], stat: dict) -> str:
             walk(c, depth + 1)
     for n in nodes:
         walk(n)
+    disabled = [e for e in (entries or []) if not e.get("enabled", True)]
     lines = [f"# 源状态 · {now_str()}", "",
              f"存活源 {sum(1 for n, _ in flat if n['ok'])}/{len(flat)} · "
              f"合并站点 {stat['sites']} · 直播 {stat['lives']} · 解析 {stat['parses']} · "
-             f"掉线站点 {stat['dead_sites']}", "",
-             "| 源 | 状态 | 类型 | 站点 | 直播 | 耗时 | 备注 |", "|---|---|---|---|---|---|---|"]
+             f"掉线站点 {stat['dead_sites']}", ""]
+    if stat.get("auto_disabled") or disabled:
+        lines.append(f"本轮自动停用 {stat.get('auto_disabled', 0)} 个 · "
+                     f"复活 {stat.get('reenabled', 0)} 个 · 当前停用 {len(disabled)} 个")
+        lines.append("")
+    lines += ["| 源 | 状态 | 类型 | 站点 | 直播 | 耗时 | 连败 | 备注 |",
+              "|---|---|---|---|---|---|---|---|"]
     for n, d in flat:
         mark = "✅" if n["ok"] else "❌"
         name = ("&nbsp;&nbsp;" * d) + n["name"]
+        fails = (state or {}).get(to_ascii_url(n["url"]).rstrip("/"), {}).get("fails", "")
         lines.append(f"| {name} | {mark} | {n['kind']} | {n['sites']} | {n['lives']} | "
-                     f"{n['ms']}ms | {n['error'][:60]} |")
+                     f"{n['ms']}ms | {fails} | {n['error'][:60]} |")
+    if disabled:
+        lines += ["", "## 已停用（连续失败达到阈值，每 24 小时复检一次）", ""]
+        for e in disabled:
+            lines.append(f"- **{e['name']}** — {e.get('disabled_reason', '')} "
+                         f"（{e.get('disabled_at', '')}）")
+            lines.append(f"  `{e['url']}`")
     return "\n".join(lines) + "\n"
+
+
+def _surl(u: str) -> str:
+    return to_ascii_url(u).rstrip("/")
+
+
+def load_json(path: str, default):
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def save_json(path: str, obj) -> None:
+    d = os.path.dirname(os.path.abspath(path))
+    if d:
+        os.makedirs(d, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def select_attempts(entries: list[dict], state: dict, retry_hours: float, log) -> list[dict]:
+    """启用的一律试；停用的每 retry_hours 小时复检一次。"""
+    now = time.time()
+    attempts = []
+    for e in entries:
+        if e.get("enabled", True):
+            attempts.append(e)
+            continue
+        if retry_hours <= 0:
+            continue
+        st = state.get(_surl(e["url"]), {})
+        if now - float(st.get("last_attempt", 0)) >= retry_hours * 3600:
+            log(f"复检停用源: {e.get('name', e['url'])}")
+            attempts.append(e)
+    return attempts
+
+
+def apply_health(entries: list[dict], attempts: list[dict], nodes: list[dict],
+                 state: dict, threshold: int, log) -> dict:
+    """成功清零，失败累加；达到阈值自动 enabled=false。
+    安全阀：本轮一个源都没成功 → 判定为网络/整站故障，不做任何停用。"""
+    now = time.time()
+    ok_total = sum(1 for n in nodes if n["ok"])
+    by_url = {_surl(e["url"]): n for e, n in zip(attempts, nodes)}
+    disabled = reenabled = 0
+
+    for e in entries:
+        k = _surl(e["url"])
+        st = state.setdefault(k, {"fails": 0, "last_attempt": 0})
+        n = by_url.get(k)
+        if n is None:
+            if not e.get("enabled", True) and not st.get("disabled_at"):
+                st["disabled_at"] = now_str()
+            continue
+
+        st["last_attempt"] = int(now)
+        if n["ok"]:
+            if st.get("fails"):
+                log(f"恢复: {e.get('name', k)}（此前连续失败 {st['fails']} 次）")
+            st["fails"] = 0
+            st["last_ok"] = now_str()
+            st["last_error"] = ""
+            if not e.get("enabled", True):
+                e["enabled"] = True
+                for f in ("disabled_at", "disabled_reason"):
+                    e.pop(f, None)
+                reenabled += 1
+                log(f"复活并重新启用: {e.get('name', k)}")
+        else:
+            st["fails"] = int(st.get("fails", 0)) + 1
+            st["last_error"] = n["error"][:140]
+            if (e.get("enabled", True) and ok_total > 0
+                    and st["fails"] >= threshold):
+                e["enabled"] = False
+                e["disabled_at"] = now_str()
+                e["disabled_reason"] = f"连续 {st['fails']} 次失败 · {n['error'][:70]}"
+                disabled += 1
+                log(f"停用: {e.get('name', k)} —— 连续 {st['fails']} 次失败")
+
+        e["fails"] = st["fails"]
+        if e.get("enabled", True):
+            e.pop("disabled_reason", None)
+            e.pop("disabled_at", None)
+
+    if ok_total == 0:
+        log("警告: 本轮 0 个源成功，判定为网络问题，已跳过停用逻辑")
+    return {"auto_disabled": disabled, "reenabled": reenabled,
+            "ok_total": ok_total, "net_fault": ok_total == 0}
 
 
 def main() -> int:
@@ -544,6 +649,13 @@ def main() -> int:
                     help="探测站点存活；不给值=全部，给数字=最多探测该数量（0=全部）")
     ap.add_argument("--probe-timeout", type=float, default=6)
     ap.add_argument("--max-sites", type=int, default=1500)
+    # ---- 死源自动淘汰 ----
+    ap.add_argument("--state", default=None, help="健康度状态文件，默认与 config 同级的 state.json")
+    ap.add_argument("--fail-threshold", type=int, default=5,
+                    help="连续失败多少次自动停用（6 小时一轮 ≈ 30 小时）")
+    ap.add_argument("--retry-disabled", type=float, default=24,
+                    help="停用后多少小时复检一次，0=永久不再试")
+    ap.add_argument("--no-auto-disable", action="store_true", help="只统计不停用")
     ap.add_argument("--quiet", action="store_true")
     a = ap.parse_args()
 
@@ -559,19 +671,35 @@ def main() -> int:
     if not os.path.exists(a.config):
         print(f"找不到配置: {a.config}", file=sys.stderr)
         return 2
-    with open(a.config, "r", encoding="utf-8") as f:
-        srcs = json.load(f).get("sources", [])
-    srcs = [s for s in srcs if s.get("enabled", True) and s.get("url")]
-    if not srcs:
-        print("没有启用的源", file=sys.stderr)
+    conf = load_json(a.config, {})
+    entries = [s for s in conf.get("sources", []) if s.get("url")]
+    if not entries:
+        print("配置里没有源", file=sys.stderr)
+        return 2
+    if not a.state:
+        a.state = os.path.join(os.path.dirname(os.path.abspath(a.config)), "state.json")
+    state = load_json(a.state, {})
+
+    attempts = select_attempts(entries, state, a.retry_disabled, log)
+    if not attempts:
+        print("没有可尝试的源（全部停用且未到复检时间）", file=sys.stderr)
         return 2
 
     ctx = Ctx(a)
-    log(f"开始拉取 {len(srcs)} 个源")
-    with futures.ThreadPoolExecutor(max_workers=min(8, len(srcs))) as pool:
-        nodes = list(pool.map(lambda s: expand(s["name"], s["url"], 0, ctx), srcs))
+    log(f"开始拉取 {len(attempts)} 个源（启用 {sum(1 for e in entries if e.get('enabled', True))} / "
+        f"共 {len(entries)}）")
+    with futures.ThreadPoolExecutor(max_workers=min(8, len(attempts))) as pool:
+        nodes = list(pool.map(lambda s: expand(s["name"], s["url"], 0, ctx), attempts))
     ok_src = sum(1 for n in nodes if n["ok"])
     log(f"顶层源 {ok_src}/{len(nodes)} 可用")
+
+    # 健康度结算：先落盘，后面就算提前退出也不会丢状态
+    health = {"auto_disabled": 0, "reenabled": 0}
+    if not a.no_auto_disable:
+        health = apply_health(entries, attempts, nodes, state, a.fail_threshold, log)
+        conf["sources"] = entries
+        save_json(a.state, state)
+        save_json(a.config, conf)
 
     singles = [n for n in flatten(nodes) if n["sites"] > 0 or n["lives"] > 0]
     if not singles:
@@ -601,12 +729,14 @@ def main() -> int:
                 "children": [dump_node(c) for c in n.get("children", [])]}
 
     status = {"updated": now_str(),
-              "summary": {"sources_ok": ok_src, "sources_total": len(nodes), **stat},
+              "summary": {"sources_ok": ok_src, "sources_total": len(nodes),
+                          "sources_enabled": sum(1 for e in entries if e.get("enabled", True)),
+                          **health, **stat},
               "sources": [dump_node(n) for n in nodes]}
     with open(os.path.join(a.out, "status.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=2)
     with open(os.path.join(a.out, "status.md"), "w", encoding="utf-8") as f:
-        f.write(render_md(nodes, stat))
+        f.write(render_md(nodes, stat, state, entries))
 
     size = os.path.getsize(os.path.join(a.out, "single.json")) / 1024
     log(f"完成: single.json {stat['sites']} 站点 / {stat['lives']} 直播 / "
