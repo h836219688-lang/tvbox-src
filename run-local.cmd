@@ -1,50 +1,41 @@
 @echo off
-chcp 65001 >nul
+chcp 936 >nul
 setlocal enabledelayedexpansion
 cd /d "%~dp0"
 
 set REPO=h836219688-lang/tvbox-src
-for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyyMMdd_HHmm"') do set STAMP=%%i
+set PYTHONIOENCODING=gbk
 if not exist logs mkdir logs
 set LOG=logs\tvbox.log
 
 echo. >> "%LOG%"
-echo ===== %STAMP% å¼€å§‹ ===== >> "%LOG%"
+echo ===== %date% %time% ¿ªÊ¼ ===== >> "%LOG%"
 
-rem Windows æ¢è¡Œç¬¦ä¼šè®© output/*.json æ¯è½®éƒ½å˜ï¼Œå…ˆå…³æŽ‰è‡ªåŠ¨è½¬æ¢
 git config core.autocrlf false
 
-rem ä¸Žè¿œç«¯å¯¹é½ï¼šå·¥ä½œåŒºå½“å”¯ä¸€çœŸç›¸ï¼Œé¿å…å’Œ GitHub Actions æ’žè½¦
-git fetch -q origin main
-git reset --soft origin/main
+echo [1/3] ¾ÛºÏ >> "%LOG%"
+python scripts\aggregate.py -c config\sources.json -o output --jobs 24 --probe-sites --probe-timeout 5 --max-sites 2000 --no-proxy --fail-threshold 5 --retry-disabled 24 >> "%LOG%" 2>&1
+if errorlevel 1 echo   [!] ¾ÛºÏ·µ»Ø·Ç 0 >> "%LOG%"
 
-echo [1/3] èšåˆ >> "%LOG%"
-python scripts\aggregate.py -c config\sources.json -o output ^
-  --jobs 24 --probe-sites --probe-timeout 5 --max-sites 2000 ^
-  --no-proxy --fail-threshold 5 --retry-disabled 24 >> "%LOG%" 2>&1
-if errorlevel 1 echo   [!] èšåˆè¿”å›žéž 0 >> "%LOG%"
-
-echo [2/3] æäº¤ >> "%LOG%"
-git add output config
-git diff --cached --quiet
-if errorlevel 1 (
-  git commit -q -m "chore: refresh (local) %STAMP%"
-  for /l %%i in (1,1,3) do (
-    git push -q origin main
-    if not errorlevel 1 goto :purged
-    echo   æŽ¨é€è¢«æ‹’ï¼Œ8 ç§’åŽé‡è¯• %%i >> "%LOG%"
-    timeout /t 8 >nul
-  )
-  echo   [!] ä¸‰æ¬¡æŽ¨é€éƒ½å¤±è´¥ >> "%LOG%"
-) else (
-  echo   æ— å˜åŒ–ï¼Œè·³è¿‡ >> "%LOG%"
+echo [2/3] Ìá½» >> "%LOG%"
+rem Ã¿ÂÖÖØÊÔ¶¼ÖØÐÂÀ­Ò»´ÎÔ¶¶Ë£ºActions ¿ÉÄÜÍ¬Ê±ÔÚÍÆ£¬Ö»ÖØÍÆ±ØÈ»Ò»Ö±Ê§°Ü
+for /l %%i in (1,1,4) do (
+  git fetch -q origin main
+  git reset --soft origin/main
+  git add output config
+  git diff --cached --quiet
+  if not errorlevel 1 goto :pushed
+  git commit -q -m "chore: refresh (local)"
+  git push -q origin main
+  if not errorlevel 1 goto :pushed
+  echo   ÍÆËÍ±»¾Ü µÚ %%i ´Î 10 ÃëºóÖØÊÔ >> "%LOG%"
+  timeout /t 10 >nul
 )
+echo   [!] ÍÆËÍ¶à´ÎÊ§°Ü ¼ì²éÍøÂç»òÆ¾Ö¤ >> "%LOG%"
 
-:purged
-echo [3/3] æ¸… CDN ç¼“å­˜ >> "%LOG%"
-for %%f in (single.json multi.json status.json status.md) do (
-  curl -s -o nul --max-time 45 "https://purge.jsdelivr.net/gh/%REPO%@main/output/%%f"
-)
+:pushed
+echo [3/3] Çå CDN »º´æ >> "%LOG%"
+for %%f in (single.json multi.json status.json status.md) do curl -s -o nul --max-time 45 "https://purge.jsdelivr.net/gh/%REPO%@main/output/%%f"
 
-echo ===== %STAMP% ç»“æŸ ===== >> "%LOG%"
+echo ===== %date% %time% ½áÊø ===== >> "%LOG%"
 endlocal

@@ -1,0 +1,23 @@
+﻿TVBox 源聚合  -  笔记本版
+========================================
+
+1. 解压到 D://tvbox-src   （路径别带中文和空格更稳）
+2. 双击 一键安装.cmd
+   第一次会弹 GitHub 登录窗，登录一次以后永久记住
+   它会自动：跑一次 -> 建每 6 小时定时任务 -> 设置插电不合盖休眠
+3. 之后不用管它。日志在 logs\tvbox.log
+4. 电视配置地址在 output\status.md 顶部，或 output\endpoints.txt
+
+常用操作
+----------------------------------------
+手动跑一次        双击 run-local.cmd
+看定时任务        schtasks /Query /TN "TVBox源聚合"
+删定时任务        schtasks /Delete /TN "TVBox源聚合" /F
+强制复检停用源    删掉 config\state.json 里各条的 last_attempt 字段
+换源 / 停用源     编辑 config\sources.json，改 enabled 的 true / false
+
+说明
+----------------------------------------
+- 没装 Python 或 git 时，一键安装.cmd 会自动打开下载页
+- 只需要 Python 3.8+ ，不用装任何第三方库
+- 这是纯拉取 + 生成 + 推送，不需要公网 IP、不开端口

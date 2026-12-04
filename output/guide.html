@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>电视看电影追剧 · 三步搞定</title>
+<style>
+  :root{--fg:#15181d;--dim:#5b6472;--line:#e3e7ee;--bg:#fff;--soft:#f6f8fb;--acc:#1f6feb;--ok:#0b8a4b;--warn:#b45309}
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 20px 60px;background:var(--bg);color:var(--fg);
+       font:16px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+       max-width:760px;margin:0 auto}
+  h1{font-size:27px;line-height:1.35;margin:0 0 6px;letter-spacing:-.3px}
+  .sub{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:19px;margin:34px 0 12px;padding-left:11px;border-left:4px solid var(--acc);line-height:1.3}
+  .step{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+  .step .n{display:inline-block;background:var(--acc);color:#fff;font-size:13px;font-weight:700;
+           border-radius:6px;padding:2px 9px;margin-right:8px;vertical-align:2px}
+  .step b{font-size:17px}
+  code,.mono{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:14px}
+  .url{display:block;background:#fff;border:1px dashed #c7d2e0;border-radius:8px;
+       padding:11px 13px;margin:10px 0;word-break:break-all;font-size:15px;color:#0b3d91}
+  .url.big{font-size:19px;font-weight:700;letter-spacing:.3px;border-style:solid;border-color:#9fc0ee}
+  .tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:5px;margin-left:6px;vertical-align:2px}
+  .tag.rec{background:#e7f6ee;color:var(--ok);border:1px solid #b9e3cd}
+  .tag.alt{background:#fdf2e3;color:var(--warn);border:1px solid #f0d6ae}
+  ul,ol{margin:8px 0 8px;padding-left:22px}
+  li{margin:5px 0}
+  .kv{color:var(--dim)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+  th,td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+  th{color:var(--dim);font-weight:600;font-size:13px}
+  .qr{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:12px 0 4px}
+  .qr img{width:118px;height:118px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .hint{font-size:14px;color:var(--dim)}
+  .warnbox{background:#fff8ed;border:1px solid #f2dcb8;border-radius:10px;padding:12px 15px;font-size:15px;margin:14px 0}
+  .okbox{background:#f2fbf6;border:1px solid #c6e8d6;border-radius:10px;padding:12px 15px;font-size:15px;margin:14px 0}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  @media print{body{padding:0;max-width:none}.step{break-inside:avoid}@page{margin:14mm}}
+</style>
+</head>
+<body>
+
+<h1>电视上看电影 · 电视剧 · 动漫</h1>
+<div class="sub">装一个 App + 填一条地址，之后不用再管。1200+ 个片源站，自动更新。</div>
+
+<div class="step">
+  <div><span class="n">前提</span><b>电视要是安卓的</b></div>
+  <ul>
+    <li>智能电视（小米 / 海信 / TCL / 创维 / 长虹 / 索尼 / 雷鸟 等）或者安卓电视盒子</li>
+    <li>电视和手机连同一个 WiFi</li>
+    <li>系统 Android 5.0 以上（2016 年后的机子基本都满足）</li>
+  </ul>
+  <div class="hint">不是安卓的电视（比如老的非智能电视）需要加一个电视盒子，一百多块那种就行。</div>
+</div>
+
+<h2>第一步 · 装 App</h2>
+
+<div class="step">
+  <div><span class="n">1</span><b>装「影视仓」</b></div>
+  <p>三条路，哪条通用哪条：</p>
+  <table>
+    <tr><th style="width:88px">方式</th><th>怎么做</th></tr>
+    <tr><td><b>A 最省事</b></td><td>电视自带的应用商店里搜 <code>影视仓</code>（有些品牌要在「应用」里搜全名）</td></tr>
+    <tr><td><b>B 好找</b></td><td>先装 <code>当贝市场</code>，再在当贝市场里搜 <code>影视仓</code>，用手机扫码推送到电视</td></tr>
+    <tr><td><b>C 兜底</b></td><td>手机或电脑下载 APK → 拷到 U 盘 → 插电视 → 打开「文件管理 / 外接存储」→ 点 APK 安装</td></tr>
+  </table>
+  <div class="hint">装的时候如果提示「禁止安装未知来源应用」，去 设置 → 账号与安全 → 允许安装未知来源 打开即可。</div>
+  <div class="hint">同类的还有 <b>OK影视</b>、<b>影视仓TV版</b>，界面差不多，随便装一个能跑就行，装两个互为备份更好。</div>
+</div>
+
+<h2>第二步 · 填一条地址</h2>
+
+<div class="step">
+  <div><span class="n">2</span><b>打开影视仓 → 设置 → 配置地址</b></div>
+  <p>路径：<span class="kv">App 左下角或右上角「设置」齿轮 → 「配置地址」→ 输入框粘贴 → 确定</span></p>
+
+  <p style="margin:16px 0 4px"><b>用这一条</b>（短链，遥控器只用打 16 个字符）<span class="tag rec">推荐</span></p>
+  <code class="url big">https://is.gd/9rz0Na</code>
+
+  <div class="qr">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fis.gd%2F9rz0Na" alt="短链二维码">
+    <div class="hint">先用手机扫这个码，能在手机浏览器里打开<br>说明你家网络能访问，再去电视上填。</div>
+  </div>
+
+  <p style="margin:16px 0 4px">短链打不开就用完整地址<span class="tag alt">备用</span></p>
+  <code class="url">https://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json</code>
+
+  <p style="margin:16px 0 4px">再不行换这两个域名<span class="tag alt">备用2 / 备用3</span></p>
+  <code class="url">https://gcore.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json</code>
+  <code class="url">https://gh-proxy.com/https://raw.githubusercontent.com/h836219688-lang/tvbox-src/main/output/single.json</code>
+
+  <div class="okbox">
+    <b>遥控器打字太痛苦？用手机代打：</b><br>
+    手机装「当贝遥控」或「悟空遥控器」→ 连上同一个 WiFi、选中你的电视 → 找到「远程输入 / 文字输入」→ 在手机上打字 → 直接出现在电视输入框里。
+  </div>
+
+  <div class="warnbox">
+    <b>注意：</b>填完点「确定」后 App 会重新加载首页，需要几秒到十几秒。第一次加载慢是正常的（要拉 1200 个源）。
+  </div>
+</div>
+
+<h2>第三步 · 开始看</h2>
+
+<div class="step">
+  <div><span class="n">3</span><b>搜片 / 浏览 / 换线路</b></div>
+  <ul>
+    <li><b>搜片</b>：首页搜索，输片名或拼音首字母都行（比如「狂飙」输 <code>kb</code>）</li>
+    <li><b>看电影/剧/动漫</b>：首页分类里直接翻，或者用搜索</li>
+    <li><b>卡、黑屏、只有声音</b>：播放页返回，选另一条「线路2 / 线路3」，片源不同线路速度差很多</li>
+    <li><b>画面不对/播不动</b>：设置里把播放器在 <code>EXO</code> 和 <code>IJK</code> 之间换一下</li>
+    <li><b>看电视直播</b>：App 里找「直播」标签；或者在配置地址里改用多仓地址（见下）后切到带直播的源</li>
+  </ul>
+</div>
+
+<div class="step">
+  <div><span class="n">+</span><b>进阶：想自己选源（多仓）</b></div>
+  <p>上面那条是「单仓」，一个地址里塞了全部片源，最省事。<br>
+  如果想在 App 里自己切换 20 个独立源（某个源崩了能当场切）：把地址换成这条。</p>
+  <code class="url">https://is.gd/oSCsWt</code>
+  <code class="url">https://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/multi.json</code>
+  <div class="hint">填多仓地址后，进「仓库 / 配置」界面会看到一个源列表，点哪个用哪个。</div>
+</div>
+
+<h2>常见问题</h2>
+
+<table>
+  <tr><th style="width:150px">现象</th><th>怎么办</th></tr>
+  <tr><td>打开一片空白，什么都搜不到</td><td>配置地址失效了。换成上面「备用2 / 备用3」的地址，重新填一次</td></tr>
+  <tr><td>搜到片子但点开黑屏</td><td>换线路（线路2/3/4）；都不行就是这部片暂时没源，换一部试试</td></tr>
+  <tr><td>能播但很卡</td><td>先换线路；还是卡就把电视网线插上，或者确认 WiFi 是 5G 频段</td></tr>
+  <tr><td>提示解析失败</td><td>设置里换播放器（EXO ↔ IJK），或换一条线路</td></tr>
+  <tr><td>过几天突然不能用了</td><td>先重启 App（配置会自动更新，不用重填）。还不行就换备用地址</td></tr>
+  <tr><td>想看电视直播（央视/卫视）</td><td>用多仓地址，选带「直播」的源；或者另外装「央视频TV版」，央视全套免费</td></tr>
+</table>
+
+<h2>这个地址为什么不用管</h2>
+
+<div class="okbox">
+  地址背后是一个每 6 小时自动跑一次的任务：重新拉取所有源 → 剔除已经死掉的站点 → 合并 → 发布。<br>
+  你电视上填的地址永远不用改，片源自己会更新；<b>连不上的源会被自动淘汰，好几天没动静的会自动踢掉</b>。
+</div>
+
+<footer>
+  当前覆盖：1200+ 个片源站 · 110+ 个直播源 · 约 20 个可切换源<br>
+  内容来自第三方公开接口，仅供个人测试与学习使用。
+</footer>
+
+</body>
+</html>
