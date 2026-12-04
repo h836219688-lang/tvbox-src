@@ -59,13 +59,13 @@
       "name": "讴歌",
       "url": "http://tv.nxog.top/m/",
       "enabled": true,
-      "fails": 3
+      "fails": 4
     },
     {
       "name": "巧技",
       "url": "http://cdn.qiaoji8.com/tvbox.json",
       "enabled": true,
-      "fails": 3
+      "fails": 4
     },
     {
       "name": "科技长青",
@@ -77,25 +77,25 @@
       "name": "毒盒",
       "url": "https://tv.youdu.fan:666",
       "enabled": true,
-      "fails": 3
+      "fails": 4
     },
     {
       "name": "饭太硬",
       "url": "http://www.xn--sss604efuw.xyz/tv",
       "enabled": true,
-      "fails": 3
+      "fails": 4
     },
     {
       "name": "饭太硬备用",
       "url": "http://饭太硬.top/tv",
       "enabled": true,
-      "fails": 3
+      "fails": 4
     },
     {
       "name": "春盈天下",
       "url": "https://wds.ecsxs.com/230864.json",
       "enabled": true,
-      "fails": 3
+      "fails": 4
     },
     {
       "name": "动漫城",
