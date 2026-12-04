@@ -523,8 +523,11 @@ def build_endpoints(repo: str, branch: str = "main") -> list[str]:
     """生成一批等价地址。国内哪条通就用哪条，坏了换下一条，内容完全一样。"""
     user = repo.split("/")[0]
     out = []
+    labels = (("精简", "output/single-lite.json"),
+              ("单仓", "output/single.json"),
+              ("多仓", "output/multi.json"))
     for name, tpl in MIRRORS:
-        for label, path in (("单仓", "output/single.json"), ("多仓", "output/multi.json")):
+        for label, path in labels:
             out.append(f"{name}|{label}|" + tpl.format(repo=repo, br=branch, path=path, user=user))
     return out
 
@@ -544,18 +547,18 @@ def render_md(nodes: list[dict], stat: dict, state: dict | None = None,
              f"合并站点 {stat['sites']} · 直播 {stat['lives']} · 解析 {stat['parses']} · "
              f"掉线站点 {stat['dead_sites']}", ""]
     if endpoints:
-        lines += ["## 配置地址（内容完全一致，国内哪条通用哪条）", "",
-                  "**单仓** — 发给别人，填完直接有；电视端首选", ""]
-        for row in endpoints:
-            name, label, url = row.split("|", 2)
-            if label == "单仓":
-                lines.append(f"- `{name}` {url}")
-        lines += ["", "**多仓** — 自己用，能切源，某个源挂了切下一个", ""]
-        for row in endpoints:
-            name, label, url = row.split("|", 2)
-            if label == "多仓":
-                lines.append(f"- `{name}` {url}")
-        lines.append("")
+        PICK = ("jsDelivr-gcore", "jsDelivr", "Statically", "gh-proxy")
+        heads = {"精简": "**精简版** — 只留实测能出数据的直连站，开 App 最快，电视端推荐这个",
+                 "单仓": "**单仓** — 全量 1200+ 站，片源最全",
+                 "多仓": "**多仓** — 20 个独立源，App 内可切换"}
+        lines += ["## 配置地址（内容完全一致，国内哪条通用哪条）", ""]
+        for label in ("精简", "单仓", "多仓"):
+            lines += [heads[label], ""]
+            for row in endpoints:
+                name, lb, url = row.split("|", 2)
+                if lb == label and name in PICK:
+                    lines.append(f"- `{name}` {url}")
+            lines.append("")
 
     if stat.get("auto_disabled") or disabled:
         lines.append(f"本轮自动停用 {stat.get('auto_disabled', 0)} 个 · "
