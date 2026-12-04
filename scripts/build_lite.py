@@ -163,6 +163,10 @@ def main() -> int:
         s.pop("_ms", None)
         s.pop("_n", None)
         s.pop("_src", None)
+        # 直连站不需要 jar。带上 jar 字段 TVBox 会去下载那个伪装的 jar，
+        # 下不到就整份配置报「接口失败」——这是精简版必须清掉的东西。
+        if s.get("type") in (0, 1) and str(s.get("api", "")).lower().startswith(("http://", "https://")):
+            s.pop("jar", None)
 
     out = {"spider": spider, "sites": picked,
            "lives": cfg.get("lives", []), "parses": cfg.get("parses", []),
