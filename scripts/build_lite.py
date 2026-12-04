@@ -174,7 +174,8 @@ def main() -> int:
     if cfg.get("wallpaper"):
         out["wallpaper"] = cfg["wallpaper"]
 
-    A.save_json(a.output, out)
+    with open(a.output, "w", encoding="utf-8") as f:   # 紧凑写：体积小、TV 解析快
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     size = os.path.getsize(a.output) / 1024
     print(f"完成: {a.output}  站点 {len(picked)} / 直播 {len(out['lives'])} / {size:.0f}KB "
           f"（原 {len(sites)} 站 → 精简 {len(picked)} 站）")
