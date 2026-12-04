@@ -41,7 +41,7 @@ jobs:
             --jobs 24 \
             --probe-sites \
             --probe-timeout 5 \
-            --max-sites 1500
+            --max-sites 2000
 
       - name: Commit output
         run: |
