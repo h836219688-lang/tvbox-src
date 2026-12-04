@@ -536,8 +536,9 @@ def render_md(nodes: list[dict], stat: dict, state: dict | None = None,
     if disabled:
         lines += ["", "## 已停用（连续失败达到阈值，每 24 小时复检一次）", ""]
         for e in disabled:
-            lines.append(f"- **{e['name']}** — {e.get('disabled_reason', '')} "
-                         f"（{e.get('disabled_at', '')}）")
+            reason = e.get("disabled_reason") or "手动停用"
+            when = e.get("disabled_at") or ""
+            lines.append(f"- **{e['name']}** — {reason}" + (f"（{when}）" if when else ""))
             lines.append(f"  `{e['url']}`")
     return "\n".join(lines) + "\n"
 
