@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-04 21:33:02",
+  "updated": "2026-12-04 21:21:45",
   "summary": {
-    "sources_ok": 21,
+    "sources_ok": 18,
     "sources_total": 21,
     "sources_enabled": 21,
     "auto_disabled": 0,
     "reenabled": 0,
-    "ok_total": 21,
+    "ok_total": 18,
     "net_fault": false,
     "primary_spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar",
-    "sites": 1217,
-    "lives": 112,
-    "parses": 157,
-    "dead_sites": 50
+    "sites": 1111,
+    "lives": 110,
+    "parses": 143,
+    "dead_sites": 49
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
       "sites": 40,
       "lives": 1,
       "parses": 4,
-      "ms": 777,
+      "ms": 187,
       "error": "",
       "children": []
     },
@@ -35,7 +35,7 @@
       "sites": 98,
       "lives": 2,
       "parses": 4,
-      "ms": 435,
+      "ms": 1571,
       "error": "",
       "children": []
     },
@@ -47,7 +47,7 @@
       "sites": 234,
       "lives": 3,
       "parses": 27,
-      "ms": 141,
+      "ms": 1471,
       "error": "",
       "children": []
     },
@@ -59,190 +59,45 @@
       "sites": 62,
       "lives": 10,
       "parses": 40,
-      "ms": 1335,
+      "ms": 154,
       "error": "",
       "children": []
     },
     {
       "name": "4K小盒子",
       "url": "http://xhztv.top/4k.json",
-      "ok": true,
-      "kind": "single",
-      "sites": 53,
-      "lives": 2,
-      "parses": 17,
-      "ms": 150,
-      "error": "",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 6885,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
       "children": []
     },
     {
       "name": "小盒子单仓",
       "url": "http://xhztv.top/xhz",
-      "ok": true,
-      "kind": "single",
-      "sites": 54,
-      "lives": 1,
-      "parses": 6,
-      "ms": 303,
-      "error": "",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 6884,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
       "children": []
     },
     {
       "name": "小盒子多仓",
       "url": "http://xhztv.top/dc",
-      "ok": true,
-      "kind": "multi",
-      "sites": 105,
-      "lives": 3,
-      "parses": 41,
-      "ms": 299,
-      "error": "",
-      "children": [
-        {
-          "name": "小盒子多仓/🚀小盒子",
-          "url": "http://xhztv.top/xhz",
-          "ok": true,
-          "kind": "single",
-          "sites": 54,
-          "lives": 1,
-          "parses": 6,
-          "ms": 372,
-          "error": "",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/🐔肥猫",
-          "url": "http://我不是.肥猫.live/接口禁止贩卖",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 2788,
-          "error": "HTTPError: HTTP Error 404: Not Found",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/🐟 摸 鱼",
-          "url": "http://我不是.摸鱼儿.top",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 1008,
-          "error": "ValueError: not a config (head='<!doctype html> <html data-design-theme=\"tide\" lang=\"zh-CN",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/🍯毒盒",
-          "url": "https://毒盒.com/tv",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 2315,
-          "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/🍯PG线路",
-          "url": "https://git.acwing.com/iduoduo/orange/-/raw/main/jsm.json",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 5367,
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/🍯影视仓",
-          "url": "https://download.kstore.space/download/2883/nzk/nzk0722.json",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 3858,
-          "error": "HTTPError: HTTP Error 401:",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/🦆神仙线路",
-          "url": "http://dp.sxtv.top:88/img",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 6885,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/🦆俊于",
-          "url": "http://home.jundie.top:81/top98.json",
-          "ok": true,
-          "kind": "single",
-          "sites": 24,
-          "lives": 2,
-          "parses": 15,
-          "ms": 815,
-          "error": "",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/😹影视资源",
-          "url": "http://bp.tvbox.cam",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 210,
-          "error": "ValueError: not a config (head='<!DOCTYPE html> <html><head> <meta name=\"robots\" content=\"",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/😹玄珠",
-          "url": "https://jihulab.com/xuanzhuapp/xzys/-/raw/main/xzvip.json",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 2673,
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/😹吾爱",
-          "url": "http://52pan.top:81/api/v3/file/get/174964/%E5%90%BE%E7%88%B1%E8%AF%84%E6%B5%8B.m3u?sign=rPssLoffquDXszCARt6UNF8MobSa1FA27XomzOluJBY%3D%3A0",
-          "ok": false,
-          "kind": "?",
-          "sites": 0,
-          "lives": 0,
-          "parses": 0,
-          "ms": 42889,
-          "error": "URLError: <urlopen error timed out>",
-          "children": []
-        },
-        {
-          "name": "小盒子多仓/😹动漫城",
-          "url": "https://www.yingm.cc/dm/dm.json",
-          "ok": true,
-          "kind": "single",
-          "sites": 27,
-          "lives": 0,
-          "parses": 20,
-          "ms": 890,
-          "error": "",
-          "children": []
-        }
-      ]
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 6832,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
+      "children": []
     },
     {
       "name": "拾光多仓",
@@ -252,7 +107,7 @@
       "sites": 519,
       "lives": 40,
       "parses": 72,
-      "ms": 314,
+      "ms": 904,
       "error": "",
       "children": [
         {
@@ -263,7 +118,7 @@
           "sites": 246,
           "lives": 20,
           "parses": 26,
-          "ms": 161,
+          "ms": 821,
           "error": "",
           "children": []
         },
@@ -275,8 +130,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2013,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 13073,
+          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
           "children": []
         },
         {
@@ -287,7 +142,7 @@
           "sites": 246,
           "lives": 20,
           "parses": 26,
-          "ms": 184,
+          "ms": 1073,
           "error": "",
           "children": []
         },
@@ -299,8 +154,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 37309,
-          "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+          "ms": 13063,
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
           "children": []
         },
         {
@@ -311,7 +166,7 @@
           "sites": 27,
           "lives": 0,
           "parses": 20,
-          "ms": 807,
+          "ms": 142,
           "error": "",
           "children": []
         },
@@ -323,7 +178,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1891,
+          "ms": 3264,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -335,7 +190,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 6487,
+          "ms": 2461,
           "error": "HTTPError: HTTP Error 401:",
           "children": []
         },
@@ -347,8 +202,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4057,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
+          "ms": 7260,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
           "children": []
         },
         {
@@ -359,8 +214,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 24276,
-          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "ms": 2158,
+          "error": "HTTPError: HTTP Error 404:",
           "children": []
         },
         {
@@ -371,7 +226,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 724,
+          "ms": 24664,
           "error": "ValueError: not a config (head='<html> <head ><style>*{margin: 0; padding: 0;}</style><met",
           "children": []
         },
@@ -383,7 +238,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4608,
+          "ms": 6479,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -395,8 +250,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1868,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 13078,
+          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
           "children": []
         }
       ]
@@ -409,7 +264,7 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 2232,
+      "ms": 497,
       "error": "",
       "children": [
         {
@@ -420,7 +275,7 @@
           "sites": 48,
           "lives": 7,
           "parses": 0,
-          "ms": 6934,
+          "ms": 198,
           "error": "",
           "children": []
         },
@@ -432,7 +287,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5993,
+          "ms": 8055,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -444,8 +299,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 28826,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
+          "ms": 6764,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
           "children": []
         },
         {
@@ -456,8 +311,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 777,
-          "error": "ValueError: not a config (head='<!-- 5665810330 --> <!DOCTYPE html> <html lang=\"en\"> <head",
+          "ms": 2498,
+          "error": "ValueError: not a config (head='<!-- 117092334788 --> <!DOCTYPE html> <html lang=\"en\"> <he",
           "children": []
         },
         {
@@ -468,8 +323,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 3553,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 21881,
+          "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
           "children": []
         },
         {
@@ -480,8 +335,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5271,
-          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "ms": 498,
+          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
           "children": []
         },
         {
@@ -492,8 +347,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5193,
-          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "ms": 343,
+          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
           "children": []
         },
         {
@@ -504,7 +359,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 438,
+          "ms": 487,
           "error": "ValueError: not a config (head='<html> <head> <meta charset=\"UTF-8\"> <title>装歌API</t')",
           "children": []
         },
@@ -516,8 +371,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2228,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 13067,
+          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
           "children": []
         },
         {
@@ -528,7 +383,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2459,
+          "ms": 16980,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -540,8 +395,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2253,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
+          "ms": 7017,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
           "children": []
         },
         {
@@ -552,8 +407,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2717,
-          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "ms": 2119,
+          "error": "HTTPError: HTTP Error 404:",
           "children": []
         }
       ]
@@ -566,7 +421,7 @@
       "sites": 72,
       "lives": 0,
       "parses": 0,
-      "ms": 614,
+      "ms": 159,
       "error": "",
       "children": []
     },
@@ -578,7 +433,7 @@
       "sites": 27,
       "lives": 0,
       "parses": 20,
-      "ms": 1687,
+      "ms": 257,
       "error": "",
       "children": []
     },
@@ -590,7 +445,7 @@
       "sites": 24,
       "lives": 2,
       "parses": 15,
-      "ms": 825,
+      "ms": 99,
       "error": "",
       "children": []
     },
@@ -602,7 +457,7 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 9539,
+      "ms": 195,
       "error": "",
       "children": []
     },
@@ -614,7 +469,7 @@
       "sites": 101,
       "lives": 17,
       "parses": 21,
-      "ms": 153,
+      "ms": 1064,
       "error": "",
       "children": []
     },
@@ -626,7 +481,7 @@
       "sites": 87,
       "lives": 40,
       "parses": 1,
-      "ms": 93,
+      "ms": 405,
       "error": "",
       "children": []
     },
@@ -638,7 +493,7 @@
       "sites": 37,
       "lives": 5,
       "parses": 21,
-      "ms": 105,
+      "ms": 645,
       "error": "",
       "children": []
     },
@@ -650,7 +505,7 @@
       "sites": 30,
       "lives": 5,
       "parses": 21,
-      "ms": 104,
+      "ms": 861,
       "error": "",
       "children": []
     },
@@ -662,7 +517,7 @@
       "sites": 55,
       "lives": 2,
       "parses": 2,
-      "ms": 58,
+      "ms": 1208,
       "error": "",
       "children": []
     },
@@ -674,7 +529,7 @@
       "sites": 55,
       "lives": 2,
       "parses": 0,
-      "ms": 70,
+      "ms": 669,
       "error": "",
       "children": []
     },
@@ -686,7 +541,7 @@
       "sites": 45,
       "lives": 4,
       "parses": 0,
-      "ms": 64,
+      "ms": 1090,
       "error": "",
       "children": []
     },
@@ -698,7 +553,7 @@
       "sites": 45,
       "lives": 4,
       "parses": 0,
-      "ms": 50,
+      "ms": 953,
       "error": "",
       "children": []
     }
