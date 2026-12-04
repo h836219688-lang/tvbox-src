@@ -42,7 +42,7 @@
 <body>
 
 <h1>电视上看电影 · 电视剧 · 动漫</h1>
-<div class="sub">装一个 App + 填一条地址，之后不用再管。精简版约 100 个实测直连站，开 App 几秒就好，地址自动更新。</div>
+<div class="sub">装一个 App + 填一条地址，之后不用再管。可播版 17 个站已验证能播放，地址每 6 小时自动更新。</div>
 
 <div class="step">
   <div><span class="n">前提</span><b>电视要是安卓的</b></div>
@@ -73,30 +73,39 @@
 
 <div class="step">
   <div><span class="n">2</span><b>打开影视仓 → 设置 → 配置地址</b></div>
-  <p>路径：<span class="kv">App 左下角或右上角「设置」齿轮 → 「配置地址」→ 输入框粘贴 → 确定</span></p>
+  <p>路径：<span class="kv">「设置」齿轮 → 「配置地址」→ 输入框粘贴 → 确定</span></p>
 
-  <p style="margin:16px 0 4px"><b>用这一条</b>（短链，遥控器只用打 16 个字符）<span class="tag rec">推荐</span></p>
-  <code class="url big">https://is.gd/dZ1xK7</code>
+  <p style="margin:16px 0 4px"><b>填这一条</b>（遥控器只打 15 个字符）<span class="tag rec">推荐</span></p>
+  <code class="url big">https://is.gd/2RRcIQ</code>
 
   <div class="qr">
-    <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fis.gd%2FdZ1xK7" alt="短链二维码">
-    <div class="hint">先用手机扫这个码，能在手机浏览器里打开<br>说明你家网络能访问，再去电视上填。</div>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fis.gd%2F2RRcIQ" alt="">
   </div>
 
-  <p style="margin:16px 0 4px">短链打不开就用完整地址<span class="tag alt">备用</span></p>
-  <code class="url">https://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single-lite.json</code>
+  <div class="okbox">
+    <b>先用手机扫上面那个码 / 或手机浏览器打开短链</b><br>
+    能显示出一段 <code>{"spider":...}</code> 的文字，说明你家网络能访问，再去电视上填。
+  </div>
 
-  <p style="margin:16px 0 4px">再不行换这两个域名<span class="tag alt">备用2 / 备用3</span></p>
-  <code class="url">https://gcore.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single-lite.json</code>
-  <code class="url">https://gh-proxy.com/https://raw.githubusercontent.com/h836219688-lang/tvbox-src/main/output/single-lite.json</code>
+  <p style="margin:18px 0 6px">四个版本，内容各不相同，按需要换：</p>
+  <table>
+    <tr><th style="width:120px">版本</th><th style="width:56px">站数</th><th>用途 / 短链</th></tr>
+    <tr><td><b>可播版</b></td><td>17</td><td>已验证能播放，最稳。先填这个<br><code>https://is.gd/2RRcIQ</code></td></tr>
+    <tr><td><b>日常版</b></td><td>56</td><td>片源更多，成人栏目已屏蔽<br><code>https://is.gd/dZ1xK7</code></td></tr>
+    <tr><td><b>儿童版</b></td><td>7</td><td>整站无成人分类，给孩子看<br><code>https://is.gd/pKQ747</code></td></tr>
+    <tr><td><b>全量版</b></td><td>1177</td><td>找冷门新片，加载慢<br><code>https://is.gd/9CHWL2</code></td></tr>
+  </table>
+
+  <p style="margin:16px 0 4px">短链打不开就用完整地址<span class="tag alt">备用</span></p>
+  <code class="url">https://gh-proxy.com/https://raw.githubusercontent.com/h836219688-lang/tvbox-src/main/output/single-lite-play.json</code>
 
   <div class="okbox">
     <b>遥控器打字太痛苦？用手机代打：</b><br>
-    手机装「当贝遥控」或「悟空遥控器」→ 连上同一个 WiFi、选中你的电视 → 找到「远程输入 / 文字输入」→ 在手机上打字 → 直接出现在电视输入框里。
+    手机装「当贝遥控」或「悟空遥控器」→ 连上同一个 WiFi、选中你的电视 → 找到「远程输入 / 文字输入」→ 手机上打字 → 直接进电视输入框。
   </div>
 
   <div class="warnbox">
-    <b>注意：</b>填完点「确定」后 App 会重新加载首页，需要几秒到十几秒。第一次加载慢是正常的（要拉 1200 个源）。
+    <b>填完点「确定」会重新加载首页</b>，需要几秒。第一次加载慢是正常的。
   </div>
 </div>
 
@@ -115,7 +124,7 @@
 
 <div class="step">
   <div><span class="n">+</span><b>进阶：想自己选源（多仓）</b></div>
-  <p>上面那条是「精简版」，开 App 最快，日常够用。<br>
+  <p>上面那条是「可播版」，已验证能播放，日常够用。<br>
   如果发现某部新片搜不到，想要最全的片源（1200+ 站），换成这条「单仓」：</p>
   <code class="url">https://is.gd/9rz0Na</code>
   <code class="url">https://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json</code>
@@ -145,7 +154,7 @@
 </div>
 
 <footer>
-  当前覆盖：精简版约 100 站（全量 1200+ 站）· 110 个直播源 · 20 个可切换源<br>
+  当前覆盖：可播版 17 站 / 日常版 56 站 / 儿童版 7 站 / 全量 1177 站 · 110 个直播源<br>
   内容来自第三方公开接口，仅供个人测试与学习使用。<br>
   本页在线版（可以直接发链接给别人）：<br>
   <code>https://h836219688-lang.github.io/tvbox-src/output/guide.html</code>
