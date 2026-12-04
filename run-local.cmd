@@ -21,6 +21,10 @@ echo [1.5] 生成精简版 >> "%LOG%"
 python scripts\build_lite.py -i output\single.json -o output\single-lite.json --max 300 --jobs 32 --timeout 6 >> "%LOG%" 2>&1
 if errorlevel 1 echo   [!] 精简版生成失败 >> "%LOG%"
 
+echo [1.6] 过滤成人内容 >> "%LOG%"
+python scripts\filter_adult.py output\single.json output\single-lite.json --timeout 7 --jobs 24 >> "%LOG%" 2>&1
+if errorlevel 1 echo   [!] 过滤失败 >> "%LOG%"
+
 echo [2/3] 提交 >> "%LOG%"
 rem 每轮重试都重新拉一次远端：Actions 可能同时在推，只重推必然一直失败
 for /l %%i in (1,1,4) do (

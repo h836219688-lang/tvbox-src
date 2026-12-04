@@ -52,6 +52,11 @@ jobs:
             -o output/single-lite.json \
             --max 300 --jobs 32 --timeout 6 --max-latency 2500
 
+      - name: Filter adult content
+        run: |
+          python scripts/filter_adult.py output/single.json output/single-lite.json \
+            --timeout 7 --jobs 24
+
       - name: Commit output
         if: always()
         run: |
