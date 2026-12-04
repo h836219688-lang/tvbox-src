@@ -1,0 +1,30 @@
+{
+  "http://127.0.0.1:8899/multi.json": {
+    "fails": 0,
+    "last_attempt": 1796388786,
+    "last_error": "",
+    "last_ok": "2026-12-04 20:53:06"
+  },
+  "http://127.0.0.1:8899/a.json": {
+    "fails": 0,
+    "last_attempt": 1796388786,
+    "last_error": "",
+    "last_ok": "2026-12-04 20:53:06"
+  },
+  "http://127.0.0.1:8899/c.b64.txt": {
+    "fails": 0,
+    "last_attempt": 1796388786,
+    "last_error": "",
+    "last_ok": "2026-12-04 20:53:06"
+  },
+  "http://127.0.0.1:8899/html.txt": {
+    "fails": 2,
+    "last_attempt": 1796388786,
+    "last_error": "ValueError: not a config (head='<html><body>404 not found</body></html>')"
+  },
+  "http://127.0.0.1:9/none.json": {
+    "fails": 2,
+    "last_attempt": 1796388786,
+    "last_error": "URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+  }
+}

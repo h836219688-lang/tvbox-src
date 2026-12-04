@@ -507,8 +507,30 @@ def build_multi(nodes: list[dict]) -> dict:
     return {"urls": [{"name": x["name"], "url": x["url"]} for x in urls]}
 
 
+MIRRORS = [
+    ("jsDelivr-gcore",  "https://gcore.jsdelivr.net/gh/{repo}@{br}/{path}"),
+    ("jsDelivr-fastly", "https://fastly.jsdelivr.net/gh/{repo}@{br}/{path}"),
+    ("jsDelivr-cf",     "https://testingcf.jsdelivr.net/gh/{repo}@{br}/{path}"),
+    ("jsDelivr",        "https://cdn.jsdelivr.net/gh/{repo}@{br}/{path}"),
+    ("Statically",      "https://cdn.statically.io/gh/{repo}/{br}/{path}"),
+    ("gh-proxy",        "https://gh-proxy.com/https://raw.githubusercontent.com/{repo}/{br}/{path}"),
+    ("GitHub-raw",      "https://raw.githubusercontent.com/{repo}/{br}/{path}"),
+    ("Gitee-镜像",       "https://gitee.com/{user}/tvbox-src/raw/{br}/{path}"),
+]
+
+
+def build_endpoints(repo: str, branch: str = "main") -> list[str]:
+    """生成一批等价地址。国内哪条通就用哪条，坏了换下一条，内容完全一样。"""
+    user = repo.split("/")[0]
+    out = []
+    for name, tpl in MIRRORS:
+        for label, path in (("单仓", "output/single.json"), ("多仓", "output/multi.json")):
+            out.append(f"{name}|{label}|" + tpl.format(repo=repo, br=branch, path=path, user=user))
+    return out
+
+
 def render_md(nodes: list[dict], stat: dict, state: dict | None = None,
-              entries: list[dict] | None = None) -> str:
+              entries: list[dict] | None = None, endpoints: list[str] | None = None) -> str:
     flat = []
     def walk(n, depth=0):
         flat.append((n, depth))
@@ -521,6 +543,20 @@ def render_md(nodes: list[dict], stat: dict, state: dict | None = None,
              f"存活源 {sum(1 for n, _ in flat if n['ok'])}/{len(flat)} · "
              f"合并站点 {stat['sites']} · 直播 {stat['lives']} · 解析 {stat['parses']} · "
              f"掉线站点 {stat['dead_sites']}", ""]
+    if endpoints:
+        lines += ["## 配置地址（内容完全一致，国内哪条通用哪条）", "",
+                  "**单仓** — 发给别人，填完直接有；电视端首选", ""]
+        for row in endpoints:
+            name, label, url = row.split("|", 2)
+            if label == "单仓":
+                lines.append(f"- `{name}` {url}")
+        lines += ["", "**多仓** — 自己用，能切源，某个源挂了切下一个", ""]
+        for row in endpoints:
+            name, label, url = row.split("|", 2)
+            if label == "多仓":
+                lines.append(f"- `{name}` {url}")
+        lines.append("")
+
     if stat.get("auto_disabled") or disabled:
         lines.append(f"本轮自动停用 {stat.get('auto_disabled', 0)} 个 · "
                      f"复活 {stat.get('reenabled', 0)} 个 · 当前停用 {len(disabled)} 个")
@@ -686,6 +722,14 @@ def main() -> int:
         print("没有可尝试的源（全部停用且未到复检时间）", file=sys.stderr)
         return 2
 
+    # 地址清单先落盘，后面就算全挂也能拿到（地址本身与源无关）
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    endpoints = build_endpoints(repo) if repo else []
+    os.makedirs(a.out, exist_ok=True)
+    if endpoints:
+        with open(os.path.join(a.out, "endpoints.txt"), "w", encoding="utf-8") as f:
+            f.write("\n".join(endpoints) + "\n")
+
     ctx = Ctx(a)
     log(f"开始拉取 {len(attempts)} 个源（启用 {sum(1 for e in entries if e.get('enabled', True))} / "
         f"共 {len(entries)}）")
@@ -737,7 +781,7 @@ def main() -> int:
     with open(os.path.join(a.out, "status.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=2)
     with open(os.path.join(a.out, "status.md"), "w", encoding="utf-8") as f:
-        f.write(render_md(nodes, stat, state, entries))
+        f.write(render_md(nodes, stat, state, entries, endpoints))
 
     size = os.path.getsize(os.path.join(a.out, "single.json")) / 1024
     log(f"完成: single.json {stat['sites']} 站点 / {stat['lives']} 直播 / "
