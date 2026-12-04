@@ -153,12 +153,18 @@ def main() -> int:
             s["_n"] = -1
             picked.append(s)
 
+    # 精简版里如果全是直连站，就别留 spider：TVBox 会去下载 jar，下不到就报「接口失败」
+    if all(x.get("type") in (0, 1) for x in picked):
+        spider = ""
+    else:
+        spider = cfg.get("spider", "")
+
     for s in picked:
         s.pop("_ms", None)
         s.pop("_n", None)
         s.pop("_src", None)
 
-    out = {"spider": cfg.get("spider", ""), "sites": picked,
+    out = {"spider": spider, "sites": picked,
            "lives": cfg.get("lives", []), "parses": cfg.get("parses", []),
            "flags": cfg.get("flags", [])}
     if cfg.get("wallpaper"):
