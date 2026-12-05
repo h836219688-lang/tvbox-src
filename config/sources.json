@@ -59,7 +59,7 @@
       "name": "讴歌",
       "url": "http://tv.nxog.top/m/",
       "enabled": false,
-      "fails": 5,
+      "fails": 6,
       "disabled_at": "2026-12-04 21:01:30",
       "disabled_reason": "连续 5 次失败 · HTTPError: HTTP Error 403: Forbidden"
     },
@@ -67,7 +67,7 @@
       "name": "巧技",
       "url": "http://cdn.qiaoji8.com/tvbox.json",
       "enabled": false,
-      "fails": 5,
+      "fails": 6,
       "disabled_at": "2026-12-04 21:01:30",
       "disabled_reason": "连续 5 次失败 · URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
     },
@@ -81,7 +81,7 @@
       "name": "毒盒",
       "url": "https://tv.youdu.fan:666",
       "enabled": false,
-      "fails": 5,
+      "fails": 6,
       "disabled_at": "2026-12-04 21:01:30",
       "disabled_reason": "连续 5 次失败 · URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
     },
@@ -89,7 +89,7 @@
       "name": "饭太硬",
       "url": "http://www.xn--sss604efuw.xyz/tv",
       "enabled": false,
-      "fails": 5,
+      "fails": 6,
       "disabled_at": "2026-12-04 21:01:30",
       "disabled_reason": "连续 5 次失败 · URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
     },
@@ -97,7 +97,7 @@
       "name": "饭太硬备用",
       "url": "http://饭太硬.top/tv",
       "enabled": false,
-      "fails": 5,
+      "fails": 6,
       "disabled_at": "2026-12-04 21:01:30",
       "disabled_reason": "连续 5 次失败 · ValueError: not a config (head='<!doctype html><html lang=\"en\"><head><"
     },
@@ -105,7 +105,7 @@
       "name": "春盈天下",
       "url": "https://wds.ecsxs.com/230864.json",
       "enabled": false,
-      "fails": 5,
+      "fails": 6,
       "disabled_at": "2026-12-04 21:01:30",
       "disabled_reason": "连续 5 次失败 · no urls[] and no sites[]"
     },
@@ -131,13 +131,13 @@
       "name": "摸鱼",
       "url": "http://我不是.摸鱼儿.top",
       "enabled": false,
-      "fails": 1
+      "fails": 2
     },
     {
       "name": "pandown",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "enabled": false,
-      "fails": 1
+      "fails": 2
     },
     {
       "name": "cluntop箱",
