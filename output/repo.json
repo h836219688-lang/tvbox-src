@@ -1,0 +1,24 @@
+{
+  "urls": [
+    {
+      "name": "可播版",
+      "url": "http://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single-lite-play.json"
+    },
+    {
+      "name": "日常版",
+      "url": "http://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single-lite.json"
+    },
+    {
+      "name": "儿童版",
+      "url": "http://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single-clean.json"
+    },
+    {
+      "name": "全量",
+      "url": "http://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/single.json"
+    },
+    {
+      "name": "极简测试",
+      "url": "http://cdn.jsdelivr.net/gh/h836219688-lang/tvbox-src@main/output/t0.json"
+    }
+  ]
+}
