@@ -33,14 +33,6 @@
       "alive": true
     },
     {
-      "name": "俊佬在线",
-      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
-      "kind": "单仓",
-      "enabled": true,
-      "sites": 35,
-      "alive": true
-    },
-    {
       "name": "短剧频道",
       "url": "https://9763.kstore.vip/aowu.json",
       "kind": "单仓",
