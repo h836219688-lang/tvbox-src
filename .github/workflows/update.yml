@@ -29,6 +29,11 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Harvest juwanhezi list
+        continue-on-error: true
+        run: |
+          python scripts/fetch_jsonlist.py --probe --min-sites 3 --merge --timeout 10 --jobs 12 || true
+
       - name: Aggregate
         env:
           PYTHONUNBUFFERED: '1'
@@ -89,7 +94,7 @@ jobs:
         if: always()
         run: |
           # jsDelivr 默认缓存 12 小时，不清的话别人电视上要等半天才更新
-          for f in single-lite.json single-lite-play.json single-clean.json single.json multi.json status.json status.md; do
+          for f in t0.json repo.json t-live.json single-lite.json single-lite-play.json single-clean.json single.json multi.json status.json status.md; do
             code=$(curl -s -o /tmp/purge.out -w '%{http_code}' --max-time 45 \
               "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/output/$f" || true)
             echo "purge output/$f -> HTTP ${code}"

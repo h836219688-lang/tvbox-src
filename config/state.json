@@ -1,176 +1,248 @@
 {
   "https://6296.kstore.vip/facat.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://d.kstore.dev/download/9280/wex.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://raw.liucn.cc/box/m.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://szyyds.cn/tv/x.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://xhztv.top/4k.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://xhztv.top/xhz": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://xhztv.top/dc": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://xmbjm.fh4u.org/dc.txt": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://ztha.top/TVBox/GYCK.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://tv.nxog.top/m": {
     "fails": 6,
-    "last_attempt": 1796484977,
+    "last_attempt": 1796555894,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "disabled_at": "2026-12-04 21:04:59"
   },
   "http://cdn.qiaoji8.com/tvbox.json": {
     "fails": 6,
-    "last_attempt": 1796484977,
-    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+    "last_attempt": 1796555894,
+    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
     "disabled_at": "2026-12-04 21:04:59"
   },
   "https://13413.kstore.space/tv/changqing.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://tv.youdu.fan:666": {
     "fails": 6,
-    "last_attempt": 1796484977,
-    "last_error": "URLError: <urlopen error [Errno 111] Connection refused>",
+    "last_attempt": 1796555894,
+    "last_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
     "disabled_at": "2026-12-04 21:04:59"
   },
   "http://www.xn--sss604efuw.xyz/tv": {
     "fails": 6,
-    "last_attempt": 1796484977,
-    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+    "last_attempt": 1796555894,
+    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
     "disabled_at": "2026-12-04 21:04:59"
   },
   "http://xn--sss604efuw.top/tv": {
     "fails": 6,
-    "last_attempt": 1796484977,
+    "last_attempt": 1796555894,
     "last_error": "ValueError: not a config (head='<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"",
     "disabled_at": "2026-12-04 21:04:59"
   },
   "https://wds.ecsxs.com/230864.json": {
     "fails": 6,
-    "last_attempt": 1796484977,
-    "last_error": "ValueError: empty body",
+    "last_attempt": 1796555894,
+    "last_error": "no urls[] and no sites[]",
     "disabled_at": "2026-12-04 21:04:59"
   },
   "http://www.yingm.cc/dm/dm.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://home.jundie.top:81/top98.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://ztha.top/TVBox/thdjk.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "http://xn--ihqu10cn4c.xn--v4q818bf34b.top": {
     "fails": 2,
-    "last_attempt": 1796484977,
-    "last_error": "ValueError: not a config (head='<!doctype html> <html data-design-theme=\"tide\" lang=\"zh-CN",
+    "last_attempt": 1796555894,
+    "last_error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"zh-CN\" data-theme=\"dark\" data-",
     "disabled_at": "2026-12-04 20:49:00"
   },
   "http://pandown.pro/tvbox/tvbox.json": {
     "fails": 2,
-    "last_attempt": 1796484977,
-    "last_error": "URLError: <urlopen error timed out>",
+    "last_attempt": 1796555894,
+    "last_error": "RemoteDisconnected: Remote end closed connection without response",
     "disabled_at": "2026-12-04 20:49:00"
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/js/aa.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/gaijinxiang/wmz-five-src/main/src/config-v18.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/no7ren/tvbox/main/0513.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://raw.githubusercontent.com/WKC0001/source-monitor/main/output/api.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   },
   "https://cdn.jsdelivr.net/gh/WKC0001/source-monitor@main/output/api.json": {
     "fails": 0,
-    "last_attempt": 1796542177,
-    "last_ok": "2026-12-06 15:29:37",
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "http://47.96.82.41:5188/svip/svip.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://www.cttv.vip/ys/json/ctys.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://www.yingm.cc/dm/dm.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/api.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://9763.kstore.vip/aowu.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://11405.kstore.space/xiaye/qk4k.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://9280.kstore.vip/aiwex.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://9280.kstore.space/wex.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "https://9280.kstore.vip/newwex.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "http://150.158.52.248/tgyg/bbm.json": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
+    "last_error": ""
+  },
+  "http://xhztv.top/DC.txt": {
+    "fails": 0,
+    "last_attempt": 1796555894,
+    "last_ok": "2026-12-06 19:18:14",
     "last_error": ""
   }
 }

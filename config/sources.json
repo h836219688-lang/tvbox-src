@@ -194,6 +194,102 @@
       "enabled": true,
       "sites": 45,
       "fails": 0
+    },
+    {
+      "name": "橘丸-幸福年年",
+      "url": "http://47.96.82.41:5188/svip/svip.json",
+      "enabled": true,
+      "sites": 18,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-软件小哥",
+      "url": "https://www.cttv.vip/ys/json/ctys.json",
+      "enabled": true,
+      "sites": 126,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-刺桐娱乐",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "enabled": true,
+      "sites": 27,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-俊佬在线",
+      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+      "enabled": true,
+      "sites": 35,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-短剧频道",
+      "url": "https://9763.kstore.vip/aowu.json",
+      "enabled": true,
+      "sites": 86,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-宝盒线路2026",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json",
+      "enabled": true,
+      "sites": 43,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-夏夏影视",
+      "url": "https://9280.kstore.vip/aiwex.json",
+      "enabled": true,
+      "sites": 98,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-王二小备用",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+      "enabled": true,
+      "sites": 28,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-机缘巧盒凯弟1",
+      "url": "https://9280.kstore.space/wex.json",
+      "enabled": true,
+      "sites": 98,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-挺好分享",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "enabled": true,
+      "sites": 98,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-bbm.json",
+      "url": "http://150.158.52.248/tgyg/bbm.json",
+      "enabled": true,
+      "sites": 123,
+      "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "橘丸-DC.txt",
+      "url": "http://xhztv.top/DC.txt",
+      "enabled": true,
+      "sites": 106,
+      "from": "juwanhezi",
+      "fails": 0
     }
   ]
 }

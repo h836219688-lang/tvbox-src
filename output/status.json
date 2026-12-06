@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-06 15:29:44",
+  "updated": "2026-12-06 19:18:35",
   "summary": {
-    "sources_ok": 21,
-    "sources_total": 21,
-    "sources_enabled": 21,
+    "sources_ok": 33,
+    "sources_total": 41,
+    "sources_enabled": 33,
     "auto_disabled": 0,
     "reenabled": 0,
-    "ok_total": 21,
+    "ok_total": 33,
     "net_fault": false,
-    "primary_spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar",
-    "sites": 1222,
-    "lives": 112,
-    "parses": 157,
-    "dead_sites": 50
+    "primary_spider": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a",
+    "sites": 1755,
+    "lives": 121,
+    "parses": 178,
+    "dead_sites": 67
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
       "sites": 40,
       "lives": 1,
       "parses": 4,
-      "ms": 1105,
+      "ms": 1027,
       "error": "",
       "children": []
     },
@@ -35,7 +35,7 @@
       "sites": 98,
       "lives": 2,
       "parses": 4,
-      "ms": 377,
+      "ms": 1753,
       "error": "",
       "children": []
     },
@@ -47,7 +47,7 @@
       "sites": 234,
       "lives": 3,
       "parses": 27,
-      "ms": 221,
+      "ms": 1305,
       "error": "",
       "children": []
     },
@@ -59,7 +59,7 @@
       "sites": 62,
       "lives": 10,
       "parses": 40,
-      "ms": 1344,
+      "ms": 148,
       "error": "",
       "children": []
     },
@@ -71,7 +71,7 @@
       "sites": 53,
       "lives": 2,
       "parses": 17,
-      "ms": 150,
+      "ms": 513,
       "error": "",
       "children": []
     },
@@ -83,7 +83,7 @@
       "sites": 54,
       "lives": 1,
       "parses": 6,
-      "ms": 330,
+      "ms": 1038,
       "error": "",
       "children": []
     },
@@ -92,10 +92,10 @@
       "url": "http://xhztv.top/dc",
       "ok": true,
       "kind": "multi",
-      "sites": 105,
+      "sites": 78,
       "lives": 3,
-      "parses": 41,
-      "ms": 331,
+      "parses": 21,
+      "ms": 506,
       "error": "",
       "children": [
         {
@@ -106,7 +106,7 @@
           "sites": 54,
           "lives": 1,
           "parses": 6,
-          "ms": 295,
+          "ms": 550,
           "error": "",
           "children": []
         },
@@ -118,7 +118,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2784,
+          "ms": 2972,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -130,8 +130,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1212,
-          "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"zh-CN\" data-theme=\"dark\" data-",
+          "ms": 556,
+          "error": "ValueError: not a config (head='<!doctype html> <html data-design-theme=\"pixel\" lang=\"zh-C",
           "children": []
         },
         {
@@ -142,8 +142,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2569,
-          "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
+          "ms": 1844,
+          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
           "children": []
         },
         {
@@ -154,8 +154,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5272,
-          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "ms": 385,
+          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
           "children": []
         },
         {
@@ -166,7 +166,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4309,
+          "ms": 2321,
           "error": "HTTPError: HTTP Error 401:",
           "children": []
         },
@@ -178,8 +178,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 3100,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 12876,
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
           "children": []
         },
         {
@@ -190,7 +190,7 @@
           "sites": 24,
           "lives": 2,
           "parses": 15,
-          "ms": 786,
+          "ms": 80,
           "error": "",
           "children": []
         },
@@ -202,7 +202,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 185,
+          "ms": 414,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html><head> <meta name=\"robots\" content=\"",
           "children": []
         },
@@ -214,7 +214,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2799,
+          "ms": 2472,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -226,20 +226,20 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 43151,
-          "error": "URLError: <urlopen error timed out>",
+          "ms": 22590,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
           "children": []
         },
         {
           "name": "小盒子多仓/😹动漫城",
           "url": "https://www.yingm.cc/dm/dm.json",
-          "ok": true,
-          "kind": "single",
-          "sites": 27,
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
           "lives": 0,
-          "parses": 20,
-          "ms": 2225,
-          "error": "",
+          "parses": 0,
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
           "children": []
         }
       ]
@@ -252,7 +252,7 @@
       "sites": 519,
       "lives": 40,
       "parses": 72,
-      "ms": 611,
+      "ms": 1038,
       "error": "",
       "children": [
         {
@@ -263,7 +263,7 @@
           "sites": 246,
           "lives": 20,
           "parses": 26,
-          "ms": 168,
+          "ms": 562,
           "error": "",
           "children": []
         },
@@ -275,8 +275,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2058,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 12868,
+          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
           "children": []
         },
         {
@@ -287,7 +287,7 @@
           "sites": 246,
           "lives": 20,
           "parses": 26,
-          "ms": 32,
+          "ms": 749,
           "error": "",
           "children": []
         },
@@ -299,8 +299,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 40759,
-          "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+          "ms": 12882,
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
           "children": []
         },
         {
@@ -311,7 +311,7 @@
           "sites": 27,
           "lives": 0,
           "parses": 20,
-          "ms": 1154,
+          "ms": 122,
           "error": "",
           "children": []
         },
@@ -323,7 +323,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2080,
+          "ms": 3483,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -335,7 +335,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4001,
+          "ms": 2394,
           "error": "HTTPError: HTTP Error 401:",
           "children": []
         },
@@ -347,8 +347,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5168,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
+          "ms": 6547,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
           "children": []
         },
         {
@@ -359,8 +359,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 33546,
-          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "ms": 2157,
+          "error": "HTTPError: HTTP Error 404:",
           "children": []
         },
         {
@@ -371,7 +371,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 772,
+          "ms": 1199,
           "error": "ValueError: not a config (head='<html> <head ><style>*{margin: 0; padding: 0;}</style><met",
           "children": []
         },
@@ -383,7 +383,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4986,
+          "ms": 6109,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -395,8 +395,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1852,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
           "children": []
         }
       ]
@@ -409,7 +409,7 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 2089,
+      "ms": 256,
       "error": "",
       "children": [
         {
@@ -420,7 +420,7 @@
           "sites": 48,
           "lives": 7,
           "parses": 0,
-          "ms": 1218,
+          "ms": 399,
           "error": "",
           "children": []
         },
@@ -432,7 +432,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 6141,
+          "ms": 5747,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -444,8 +444,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2057,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
+          "ms": 6540,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
           "children": []
         },
         {
@@ -456,8 +456,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 889,
-          "error": "ValueError: not a config (head='<!-- 724542207223 --> <!DOCTYPE html> <html lang=\"en\"> <he",
+          "ms": 882,
+          "error": "ValueError: not a config (head='<!-- 377610836940 --> <!DOCTYPE html> <html lang=\"en\"> <he",
           "children": []
         },
         {
@@ -468,8 +468,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 3687,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 21848,
+          "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
           "children": []
         },
         {
@@ -480,8 +480,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5459,
-          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "ms": 372,
+          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
           "children": []
         },
         {
@@ -492,8 +492,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5229,
-          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "ms": 364,
+          "error": "ValueError: not a config (head='<!DOCTYPE html> <html class=\"devise-layout-html\"> <head pr",
           "children": []
         },
         {
@@ -504,7 +504,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 430,
+          "ms": 512,
           "error": "ValueError: not a config (head='<html> <head> <meta charset=\"UTF-8\"> <title>装歌API</t')",
           "children": []
         },
@@ -516,8 +516,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2494,
-          "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+          "ms": 12883,
+          "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
           "children": []
         },
         {
@@ -528,8 +528,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2481,
-          "error": "HTTPError: HTTP Error 404: Not Found",
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
           "children": []
         },
         {
@@ -540,8 +540,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 615,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
           "children": []
         },
         {
@@ -552,11 +552,35 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 13733,
-          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
           "children": []
         }
       ]
+    },
+    {
+      "name": "讴歌",
+      "url": "http://tv.nxog.top/m/",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 3847,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "children": []
+    },
+    {
+      "name": "巧技",
+      "url": "http://cdn.qiaoji8.com/tvbox.json",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 12876,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway",
+      "children": []
     },
     {
       "name": "科技长青",
@@ -566,8 +590,56 @@
       "sites": 72,
       "lives": 0,
       "parses": 0,
-      "ms": 841,
+      "ms": 244,
       "error": "",
+      "children": []
+    },
+    {
+      "name": "毒盒",
+      "url": "https://tv.youdu.fan:666",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 10433,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
+      "children": []
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.xn--sss604efuw.xyz/tv",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 12858,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway",
+      "children": []
+    },
+    {
+      "name": "饭太硬备用",
+      "url": "http://饭太硬.top/tv",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 493,
+      "error": "ValueError: not a config (head='<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"",
+      "children": []
+    },
+    {
+      "name": "春盈天下",
+      "url": "https://wds.ecsxs.com/230864.json",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 5123,
+      "error": "no urls[] and no sites[]",
       "children": []
     },
     {
@@ -578,7 +650,7 @@
       "sites": 27,
       "lives": 0,
       "parses": 20,
-      "ms": 3219,
+      "ms": 204,
       "error": "",
       "children": []
     },
@@ -590,7 +662,7 @@
       "sites": 24,
       "lives": 2,
       "parses": 15,
-      "ms": 1122,
+      "ms": 92,
       "error": "",
       "children": []
     },
@@ -602,8 +674,32 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 1379,
+      "ms": 195,
       "error": "",
+      "children": []
+    },
+    {
+      "name": "摸鱼",
+      "url": "http://我不是.摸鱼儿.top",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 633,
+      "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"zh-CN\" data-theme=\"dark\" data-",
+      "children": []
+    },
+    {
+      "name": "pandown",
+      "url": "http://pandown.pro/tvbox/tvbox.json",
+      "ok": false,
+      "kind": "?",
+      "sites": 0,
+      "lives": 0,
+      "parses": 0,
+      "ms": 46956,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
       "children": []
     },
     {
@@ -614,7 +710,7 @@
       "sites": 101,
       "lives": 17,
       "parses": 21,
-      "ms": 74,
+      "ms": 468,
       "error": "",
       "children": []
     },
@@ -626,7 +722,7 @@
       "sites": 87,
       "lives": 40,
       "parses": 1,
-      "ms": 62,
+      "ms": 788,
       "error": "",
       "children": []
     },
@@ -638,7 +734,7 @@
       "sites": 37,
       "lives": 5,
       "parses": 21,
-      "ms": 90,
+      "ms": 459,
       "error": "",
       "children": []
     },
@@ -650,7 +746,7 @@
       "sites": 30,
       "lives": 5,
       "parses": 21,
-      "ms": 65,
+      "ms": 743,
       "error": "",
       "children": []
     },
@@ -662,7 +758,7 @@
       "sites": 55,
       "lives": 2,
       "parses": 2,
-      "ms": 74,
+      "ms": 975,
       "error": "",
       "children": []
     },
@@ -674,7 +770,7 @@
       "sites": 55,
       "lives": 2,
       "parses": 0,
-      "ms": 62,
+      "ms": 568,
       "error": "",
       "children": []
     },
@@ -686,7 +782,7 @@
       "sites": 54,
       "lives": 4,
       "parses": 0,
-      "ms": 83,
+      "ms": 889,
       "error": "",
       "children": []
     },
@@ -698,9 +794,298 @@
       "sites": 54,
       "lives": 4,
       "parses": 0,
-      "ms": 486,
+      "ms": 1298,
       "error": "",
       "children": []
+    },
+    {
+      "name": "橘丸-幸福年年",
+      "url": "http://47.96.82.41:5188/svip/svip.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 18,
+      "lives": 2,
+      "parses": 27,
+      "ms": 87,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-软件小哥",
+      "url": "https://www.cttv.vip/ys/json/ctys.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 126,
+      "lives": 1,
+      "parses": 16,
+      "ms": 390,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-刺桐娱乐",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 27,
+      "lives": 0,
+      "parses": 20,
+      "ms": 455,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-俊佬在线",
+      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 35,
+      "lives": 1,
+      "parses": 4,
+      "ms": 162,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-短剧频道",
+      "url": "https://9763.kstore.vip/aowu.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 86,
+      "lives": 7,
+      "parses": 2,
+      "ms": 132,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-宝盒线路2026",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 43,
+      "lives": 1,
+      "parses": 2,
+      "ms": 157,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-夏夏影视",
+      "url": "https://9280.kstore.vip/aiwex.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 98,
+      "lives": 2,
+      "parses": 4,
+      "ms": 262,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-王二小备用",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 28,
+      "lives": 1,
+      "parses": 5,
+      "ms": 170,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-机缘巧盒凯弟1",
+      "url": "https://9280.kstore.space/wex.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 98,
+      "lives": 2,
+      "parses": 4,
+      "ms": 181,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-挺好分享",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 98,
+      "lives": 2,
+      "parses": 4,
+      "ms": 222,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-bbm.json",
+      "url": "http://150.158.52.248/tgyg/bbm.json",
+      "ok": true,
+      "kind": "single",
+      "sites": 123,
+      "lives": 1,
+      "parses": 9,
+      "ms": 84,
+      "error": "",
+      "children": []
+    },
+    {
+      "name": "橘丸-DC.txt",
+      "url": "http://xhztv.top/DC.txt",
+      "ok": true,
+      "kind": "multi",
+      "sites": 106,
+      "lives": 6,
+      "parses": 11,
+      "ms": 176,
+      "error": "",
+      "children": [
+        {
+          "name": "橘丸-DC.txt/🚀小盒子",
+          "url": "https://tv.菜妮丝.top",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 416,
+          "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/饭太硬",
+          "url": "http://www.饭太硬.com/tv",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 21863,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/肥猫",
+          "url": "http://肥猫.com",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 1235,
+          "error": "ValueError: not a config (head='<html> <head ><style>*{margin: 0; padding: 0;}</style><met",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/寳盒",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+          "ok": true,
+          "kind": "single",
+          "sites": 77,
+          "lives": 1,
+          "parses": 3,
+          "ms": 597,
+          "error": "",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/王二小",
+          "url": "http://tvbox.王二小放牛娃.top",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 6891,
+          "error": "RemoteDisconnected: Remote end closed connection without response",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/盒子迷",
+          "url": "https://盒子迷.top/禁止贩卖",
+          "ok": true,
+          "kind": "single",
+          "sites": 29,
+          "lives": 5,
+          "parses": 8,
+          "ms": 870,
+          "error": "",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/菜妮丝线路",
+          "url": "https://tv.菜妮丝.top",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 458,
+          "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/巧技",
+          "url": "http://cdn.qiaoji8.com/tvbox.json",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 12895,
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/饭太硬2",
+          "url": "http://www.饭太硬.net/tv",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/饭太硬3",
+          "url": "http://www.饭太硬.art/tv",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/饭太硬4",
+          "url": "http://fty.xxooo.cf/tv",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
+          "children": []
+        },
+        {
+          "name": "橘丸-DC.txt/饭太硬5",
+          "url": "http://fty.888484.xyz/tv",
+          "ok": false,
+          "kind": "?",
+          "sites": 0,
+          "lives": 0,
+          "parses": 0,
+          "ms": 0,
+          "error": "RuntimeError: fetch budget exhausted",
+          "children": []
+        }
+      ]
     }
   ]
 }
