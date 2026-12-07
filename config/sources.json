@@ -39,7 +39,7 @@
       "enabled": true,
       "sites": 35,
       "from": "juwanhezi",
-      "fails": 2
+      "fails": 3
     },
     {
       "name": "橘丸-短剧频道",
@@ -151,6 +151,13 @@
       "enabled": true,
       "sites": 106,
       "from": "juwanhezi",
+      "fails": 0
+    },
+    {
+      "name": "挺好分享",
+      "url": "https://jiekou.netlify.app/svip.json",
+      "enabled": true,
+      "sites": 246,
       "fails": 0
     }
   ]
