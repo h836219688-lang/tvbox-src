@@ -39,7 +39,7 @@
       "enabled": true,
       "sites": 35,
       "from": "juwanhezi",
-      "fails": 3
+      "fails": 4
     },
     {
       "name": "橘丸-短剧频道",
@@ -158,6 +158,13 @@
       "url": "https://jiekou.netlify.app/svip.json",
       "enabled": true,
       "sites": 246,
+      "fails": 0
+    },
+    {
+      "name": "金鱼box接口",
+      "url": "http://zhangqun1818.serv00.net/zq/api.json",
+      "enabled": true,
+      "sites": 19,
       "fails": 0
     }
   ]
