@@ -36,10 +36,12 @@
     {
       "name": "橘丸-俊佬在线",
       "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
-      "enabled": true,
+      "enabled": false,
       "sites": 35,
       "from": "juwanhezi",
-      "fails": 4
+      "fails": 5,
+      "disabled_at": "2026-12-09 02:21:56",
+      "disabled_reason": "连续 5 次失败 · URLError: <urlopen error timed out>"
     },
     {
       "name": "橘丸-短剧频道",
