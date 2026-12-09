@@ -9,7 +9,7 @@
       "alive": true
     },
     {
-      "name": "软件小哥",
+      "name": "机缘巧盒凯弟1",
       "url": "https://www.cttv.vip/ys/json/ctys.json",
       "kind": "单仓",
       "enabled": true,
@@ -17,15 +17,15 @@
       "alive": true
     },
     {
-      "name": "刺桐娱乐",
-      "url": "https://www.yingm.cc/dm/dm.json",
+      "name": "短剧频道",
+      "url": "https://9280.kstore.vip/newwex.json",
       "kind": "单仓",
       "enabled": true,
-      "sites": 27,
+      "sites": 97,
       "alive": true
     },
     {
-      "name": "动漫专属",
+      "name": "王二小（新）",
       "url": "http://home.jundie.top:81/top98.json",
       "kind": "单仓",
       "enabled": true,
@@ -33,7 +33,15 @@
       "alive": true
     },
     {
-      "name": "短剧频道",
+      "name": "俊佬在线",
+      "url": "https://9280.kstore.vip/aiwex.json",
+      "kind": "单仓",
+      "enabled": true,
+      "sites": 97,
+      "alive": true
+    },
+    {
+      "name": "王二小备用",
       "url": "https://9763.kstore.vip/aowu.json",
       "kind": "单仓",
       "enabled": true,
@@ -41,23 +49,15 @@
       "alive": true
     },
     {
-      "name": "嗷呜2线",
-      "url": "https://9280.kstore.space/wex.json",
+      "name": "嗷呜备用",
+      "url": "https://www.yingm.cc/dm/dm.json",
       "kind": "单仓",
       "enabled": true,
-      "sites": 97,
+      "sites": 27,
       "alive": true
     },
     {
-      "name": "牛二线路",
-      "url": "https://11405.kstore.space/xiaye/qk4k.json",
-      "kind": "单仓",
-      "enabled": true,
-      "sites": 43,
-      "alive": true
-    },
-    {
-      "name": "夏夏影视",
+      "name": "宝盒线路2026",
       "url": "https://ztha.top/TVBox/thdjk.json",
       "kind": "单仓",
       "enabled": true,
@@ -65,15 +65,7 @@
       "alive": true
     },
     {
-      "name": "挺好分享",
-      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
-      "kind": "单仓",
-      "enabled": true,
-      "sites": 28,
-      "alive": true
-    },
-    {
-      "name": "嗷呜备用",
+      "name": "少儿频道",
       "url": "https://szyyds.cn/tv/x.json",
       "kind": "单仓",
       "enabled": true,
@@ -81,7 +73,7 @@
       "alive": true
     },
     {
-      "name": "小马线路",
+      "name": "凯弟3线",
       "url": "https://jiekou.netlify.app/svip.json",
       "kind": "单仓",
       "enabled": true,
@@ -90,18 +82,10 @@
     },
     {
       "name": "拾光趣乐屋",
-      "url": "http://xhztv.top/4k.json",
+      "url": "https://9280.kstore.space/wex.json",
       "kind": "单仓",
       "enabled": true,
-      "sites": 53,
-      "alive": true
-    },
-    {
-      "name": "金鱼box接口",
-      "url": "http://zhangqun1818.serv00.net/zq/api.json",
-      "kind": "单仓",
-      "enabled": true,
-      "sites": 19,
+      "sites": 97,
       "alive": true
     },
     {
@@ -113,15 +97,15 @@
       "alive": true
     },
     {
-      "name": "挺好分享多仓",
-      "url": "http://xhztv.top/DC.txt",
+      "name": "小盒子多仓（备）",
+      "url": "http://ztha.top/TVBox/GYCK.json",
       "kind": "多仓",
       "enabled": true,
-      "sites": 106,
+      "sites": 48,
       "alive": true
     },
     {
-      "name": "小盒子多仓（备）",
+      "name": "挺好分享多仓",
       "url": "http://xhztv.top/dc",
       "kind": "多仓",
       "enabled": true,
@@ -137,11 +121,11 @@
       "alive": true
     },
     {
-      "name": "GYCK.json",
-      "url": "http://ztha.top/TVBox/GYCK.json",
+      "name": "DC.txt",
+      "url": "http://xhztv.top/DC.txt",
       "kind": "多仓",
       "enabled": true,
-      "sites": 48,
+      "sites": 106,
       "alive": true
     }
   ]
