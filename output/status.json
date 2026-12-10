@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-10 11:00:23",
+  "updated": "2026-12-11 06:40:19",
   "summary": {
     "sources_ok": 20,
-    "sources_total": 21,
+    "sources_total": 20,
     "sources_enabled": 20,
     "auto_disabled": 0,
     "reenabled": 0,
     "ok_total": 20,
     "net_fault": false,
     "primary_spider": "https://jiekou.netlify.app/svip.jar",
-    "sites": 1115,
+    "sites": 1117,
     "lives": 58,
     "parses": 131,
-    "dead_sites": 19
+    "dead_sites": 17
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
       "sites": 18,
       "lives": 2,
       "parses": 27,
-      "ms": 446,
+      "ms": 437,
       "error": "",
       "children": []
     },
@@ -35,7 +35,7 @@
       "sites": 126,
       "lives": 1,
       "parses": 16,
-      "ms": 1470,
+      "ms": 1096,
       "error": "",
       "children": []
     },
@@ -47,7 +47,7 @@
       "sites": 27,
       "lives": 0,
       "parses": 20,
-      "ms": 800,
+      "ms": 761,
       "error": "",
       "children": []
     },
@@ -59,20 +59,8 @@
       "sites": 24,
       "lives": 2,
       "parses": 15,
-      "ms": 776,
+      "ms": 699,
       "error": "",
-      "children": []
-    },
-    {
-      "name": "橘丸-俊佬在线",
-      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
-      "ok": false,
-      "kind": "?",
-      "sites": 0,
-      "lives": 0,
-      "parses": 0,
-      "ms": 42047,
-      "error": "URLError: <urlopen error timed out>",
       "children": []
     },
     {
@@ -83,7 +71,7 @@
       "sites": 86,
       "lives": 7,
       "parses": 2,
-      "ms": 398,
+      "ms": 602,
       "error": "",
       "children": []
     },
@@ -95,7 +83,7 @@
       "sites": 43,
       "lives": 1,
       "parses": 2,
-      "ms": 482,
+      "ms": 566,
       "error": "",
       "children": []
     },
@@ -107,7 +95,7 @@
       "sites": 97,
       "lives": 2,
       "parses": 4,
-      "ms": 460,
+      "ms": 664,
       "error": "",
       "children": []
     },
@@ -119,7 +107,7 @@
       "sites": 28,
       "lives": 1,
       "parses": 5,
-      "ms": 196,
+      "ms": 218,
       "error": "",
       "children": []
     },
@@ -131,7 +119,7 @@
       "sites": 97,
       "lives": 2,
       "parses": 4,
-      "ms": 459,
+      "ms": 585,
       "error": "",
       "children": []
     },
@@ -143,7 +131,7 @@
       "sites": 62,
       "lives": 10,
       "parses": 40,
-      "ms": 761,
+      "ms": 696,
       "error": "",
       "children": []
     },
@@ -155,7 +143,7 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 1413,
+      "ms": 1180,
       "error": "",
       "children": []
     },
@@ -167,7 +155,7 @@
       "sites": 97,
       "lives": 2,
       "parses": 4,
-      "ms": 230,
+      "ms": 458,
       "error": "",
       "children": []
     },
@@ -179,7 +167,7 @@
       "sites": 53,
       "lives": 2,
       "parses": 17,
-      "ms": 173,
+      "ms": 191,
       "error": "",
       "children": []
     },
@@ -191,7 +179,7 @@
       "sites": 123,
       "lives": 1,
       "parses": 9,
-      "ms": 431,
+      "ms": 426,
       "error": "",
       "children": []
     },
@@ -203,7 +191,7 @@
       "sites": 48,
       "lives": 7,
       "parses": 0,
-      "ms": 1301,
+      "ms": 1242,
       "error": "",
       "children": [
         {
@@ -214,7 +202,7 @@
           "sites": 48,
           "lives": 7,
           "parses": 0,
-          "ms": 1208,
+          "ms": 1219,
           "error": "",
           "children": []
         },
@@ -226,7 +214,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 5329,
+          "ms": 5810,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -238,8 +226,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1812,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
+          "ms": 43624,
+          "error": "URLError: <urlopen error timed out>",
           "children": []
         },
         {
@@ -250,8 +238,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1011,
-          "error": "ValueError: not a config (head='<!-- 121465108594 --> <!DOCTYPE html> <html lang=\"en\"> <he",
+          "ms": 896,
+          "error": "ValueError: not a config (head='<!-- 431507985503 --> <!DOCTYPE html> <html lang=\"en\"> <he",
           "children": []
         },
         {
@@ -262,7 +250,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2853,
+          "ms": 3900,
           "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
@@ -274,7 +262,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4764,
+          "ms": 4875,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -286,7 +274,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4738,
+          "ms": 4810,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -298,7 +286,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 717,
+          "ms": 529,
           "error": "ValueError: not a config (head='<html> <head> <meta charset=\"UTF-8\"> <title>装歌API</t')",
           "children": []
         },
@@ -310,7 +298,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2616,
+          "ms": 2399,
           "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
@@ -322,7 +310,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2130,
+          "ms": 2322,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -334,7 +322,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 562,
+          "ms": 628,
           "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
           "children": []
         },
@@ -346,7 +334,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2577,
+          "ms": 2788,
           "error": "HTTPError: HTTP Error 502: Bad Gateway",
           "children": []
         }
@@ -360,7 +348,7 @@
       "sites": 105,
       "lives": 3,
       "parses": 41,
-      "ms": 279,
+      "ms": 377,
       "error": "",
       "children": [
         {
@@ -371,7 +359,7 @@
           "sites": 54,
           "lives": 1,
           "parses": 6,
-          "ms": 225,
+          "ms": 392,
           "error": "",
           "children": []
         },
@@ -383,7 +371,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2627,
+          "ms": 2694,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -395,8 +383,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 589,
-          "error": "ValueError: not a config (head='<!doctype html> <html data-design-theme=\"pixel\" lang=\"zh-C",
+          "ms": 847,
+          "error": "ValueError: not a config (head='<!doctype html> <html data-design-theme=\"ink\" lang=\"zh-CN\"",
           "children": []
         },
         {
@@ -407,7 +395,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2333,
+          "ms": 2420,
           "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
           "children": []
         },
@@ -419,7 +407,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4736,
+          "ms": 4844,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -431,7 +419,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2921,
+          "ms": 3506,
           "error": "HTTPError: HTTP Error 401:",
           "children": []
         },
@@ -443,7 +431,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 3038,
+          "ms": 3025,
           "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
@@ -455,7 +443,7 @@
           "sites": 24,
           "lives": 2,
           "parses": 15,
-          "ms": 738,
+          "ms": 707,
           "error": "",
           "children": []
         },
@@ -467,7 +455,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 408,
+          "ms": 503,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html><head> <meta name=\"robots\" content=\"",
           "children": []
         },
@@ -479,7 +467,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2576,
+          "ms": 2634,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -491,7 +479,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 42647,
+          "ms": 42627,
           "error": "URLError: <urlopen error timed out>",
           "children": []
         },
@@ -503,7 +491,7 @@
           "sites": 27,
           "lives": 0,
           "parses": 20,
-          "ms": 994,
+          "ms": 932,
           "error": "",
           "children": []
         }
@@ -517,7 +505,7 @@
       "sites": 519,
       "lives": 40,
       "parses": 72,
-      "ms": 460,
+      "ms": 441,
       "error": "",
       "children": [
         {
@@ -528,7 +516,7 @@
           "sites": 246,
           "lives": 20,
           "parses": 26,
-          "ms": 149,
+          "ms": 139,
           "error": "",
           "children": []
         },
@@ -540,7 +528,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2026,
+          "ms": 2016,
           "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
@@ -552,7 +540,7 @@
           "sites": 246,
           "lives": 20,
           "parses": 26,
-          "ms": 181,
+          "ms": 133,
           "error": "",
           "children": []
         },
@@ -564,7 +552,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 41871,
+          "ms": 41857,
           "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
           "children": []
         },
@@ -576,7 +564,7 @@
           "sites": 27,
           "lives": 0,
           "parses": 20,
-          "ms": 782,
+          "ms": 723,
           "error": "",
           "children": []
         },
@@ -588,7 +576,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2482,
+          "ms": 2083,
           "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
@@ -600,7 +588,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 3122,
+          "ms": 4694,
           "error": "HTTPError: HTTP Error 401:",
           "children": []
         },
@@ -612,8 +600,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1924,
-          "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\" data-theme=\"pastel\" dat",
+          "ms": 43589,
+          "error": "URLError: <urlopen error timed out>",
           "children": []
         },
         {
@@ -624,7 +612,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 12338,
+          "ms": 12853,
           "error": "HTTPError: HTTP Error 502: Bad Gateway",
           "children": []
         },
@@ -636,7 +624,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 372,
+          "ms": 601,
           "error": "ValueError: not a config (head='<html> <head ><style>*{margin: 0; padding: 0;}</style><met",
           "children": []
         },
@@ -648,7 +636,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 4365,
+          "ms": 4726,
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "children": []
         },
@@ -660,7 +648,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2005,
+          "ms": 1979,
           "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         }
@@ -674,7 +662,7 @@
       "sites": 106,
       "lives": 6,
       "parses": 11,
-      "ms": 184,
+      "ms": 116,
       "error": "",
       "children": [
         {
@@ -685,7 +673,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 126,
+          "ms": 142,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
           "children": []
         },
@@ -697,7 +685,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 850,
+          "ms": 1724,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html> <head> <meta http-equiv=\"Content-')",
           "children": []
         },
@@ -709,7 +697,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 467,
+          "ms": 482,
           "error": "ValueError: not a config (head='<html> <head ><style>*{margin: 0; padding: 0;}</style><met",
           "children": []
         },
@@ -721,7 +709,7 @@
           "sites": 77,
           "lives": 1,
           "parses": 3,
-          "ms": 76,
+          "ms": 91,
           "error": "",
           "children": []
         },
@@ -733,7 +721,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 532,
+          "ms": 4671,
           "error": "ValueError: not a config (head='<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
           "children": []
         },
@@ -745,7 +733,7 @@
           "sites": 29,
           "lives": 5,
           "parses": 8,
-          "ms": 216,
+          "ms": 451,
           "error": "",
           "children": []
         },
@@ -757,7 +745,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 184,
+          "ms": 121,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"zh-CN\"> <head> <meta charset=\"",
           "children": []
         },
@@ -769,7 +757,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2305,
+          "ms": 2424,
           "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
@@ -781,7 +769,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 1442,
+          "ms": 1004,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"en\"> <head> <meta name=\"360-a'",
           "children": []
         },
@@ -793,8 +781,8 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 797,
-          "error": "ValueError: not a config (head='\\x00\\x10JFIF\\x00\\x01\\x01\\x00\\x00\\x01\\x00\\x01\\x00\\x00\\x00\\x",
+          "ms": 4191,
+          "error": "HTTPError: HTTP Error 404: Not Found",
           "children": []
         },
         {
@@ -805,7 +793,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 2848,
+          "ms": 2786,
           "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
           "children": []
         },
@@ -817,7 +805,7 @@
           "sites": 0,
           "lives": 0,
           "parses": 0,
-          "ms": 684,
+          "ms": 1408,
           "error": "ValueError: not a config (head='<!DOCTYPE html> <html lang=\"en\"> <head> <meta name=\"360-a'",
           "children": []
         }
@@ -831,7 +819,7 @@
       "sites": 246,
       "lives": 20,
       "parses": 26,
-      "ms": 172,
+      "ms": 158,
       "error": "",
       "children": []
     },
@@ -843,7 +831,7 @@
       "sites": 19,
       "lives": 3,
       "parses": 5,
-      "ms": 584,
+      "ms": 525,
       "error": "",
       "children": []
     }
