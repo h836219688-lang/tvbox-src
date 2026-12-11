@@ -39,7 +39,7 @@
       "enabled": false,
       "sites": 35,
       "from": "juwanhezi",
-      "fails": 6,
+      "fails": 7,
       "disabled_at": "2026-12-09 02:21:56",
       "disabled_reason": "连续 5 次失败 · URLError: <urlopen error timed out>"
     },
