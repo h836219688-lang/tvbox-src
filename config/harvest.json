@@ -69,7 +69,7 @@
       "url": "https://9280.kstore.vip/aiwex.json",
       "kind": "单仓",
       "enabled": true,
-      "sites": 97,
+      "sites": 98,
       "alive": true
     },
     {
@@ -93,7 +93,7 @@
       "url": "https://9280.kstore.vip/newwex.json",
       "kind": "单仓",
       "enabled": true,
-      "sites": 97,
+      "sites": 98,
       "alive": true
     },
     {
