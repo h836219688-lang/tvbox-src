@@ -39,7 +39,7 @@
       "enabled": false,
       "sites": 35,
       "from": "juwanhezi",
-      "fails": 15,
+      "fails": 16,
       "disabled_at": "2026-12-09 02:21:56",
       "disabled_reason": "连续 5 次失败 · URLError: <urlopen error timed out>"
     },
@@ -167,7 +167,7 @@
       "url": "http://zhangqun1818.serv00.net/zq/api.json",
       "enabled": true,
       "sites": 19,
-      "fails": 1
+      "fails": 0
     },
     {
       "name": "小盒子4K",

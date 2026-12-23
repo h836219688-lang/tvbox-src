@@ -1,6 +1,6 @@
-# 源状态 · 2026-12-23 21:46:51
+# 源状态 · 2026-12-24 06:56:15
 
-存活源 29/69 · 合并站点 1144 · 直播 55 · 解析 129 · 掉线站点 15
+存活源 30/70 · 合并站点 1164 · 直播 58 · 解析 131 · 掉线站点 15
 
 ## 配置地址（内容完全一致，国内哪条通用哪条）
 
@@ -29,75 +29,76 @@
 
 | 源 | 状态 | 类型 | 站点 | 直播 | 耗时 | 连败 | 备注 |
 |---|---|---|---|---|---|---|---|
-| 橘丸-幸福年年 | ✅ | single | 18 | 2 | 378ms | 0 |  |
-| 橘丸-软件小哥 | ✅ | single | 165 | 1 | 6705ms | 0 |  |
-| 橘丸-刺桐娱乐 | ✅ | single | 27 | 0 | 541ms | 0 |  |
-| 橘丸-动漫专属 | ✅ | single | 24 | 2 | 422ms | 0 |  |
-| 橘丸-短剧频道 | ✅ | single | 88 | 7 | 301ms | 0 |  |
-| 橘丸-宝盒线路2026 | ✅ | single | 46 | 1 | 123ms | 0 |  |
-| 橘丸-夏夏影视 | ✅ | single | 98 | 2 | 354ms | 0 |  |
-| 橘丸-王二小备用 | ✅ | single | 28 | 1 | 202ms | 0 |  |
-| 橘丸-机缘巧盒凯弟1 | ✅ | single | 98 | 2 | 144ms | 0 |  |
-| 橘丸-牛二线路 | ✅ | single | 62 | 10 | 591ms | 0 |  |
-| 橘丸-嗷呜2线 | ✅ | single | 48 | 7 | 763ms | 0 |  |
-| 橘丸-挺好分享 | ✅ | single | 98 | 2 | 136ms | 0 |  |
-| 橘丸-分享者 | ✅ | single | 53 | 2 | 46ms | 0 |  |
-| 橘丸-bbm.json | ✅ | single | 123 | 1 | 369ms | 0 |  |
-| 橘丸-小盒子多仓（备） | ✅ | multi | 48 | 7 | 964ms | 0 |  |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/📛挺好分享 | ✅ | single | 48 | 7 | 755ms | 0 |  |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🍳挺好丨讴歌线路 | ❌ | ? | 0 | 0 | 4489ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🐯小虎斑线路 | ❌ | ? | 0 | 0 | 1998ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀One线路 | ❌ | ? | 0 | 0 | 671ms |  | ValueError: not a config (head='<!-- 722869278612 --> <!DOCT |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀南风线路 | ❌ | ? | 0 | 0 | 1804ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀刘伟线路 | ❌ | ? | 0 | 0 | 4156ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀剪影线路 | ❌ | ? | 0 | 0 | 4009ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀讴歌线路 | ❌ | ? | 0 | 0 | 337ms |  | ValueError: not a config (head='<html> <head> <meta charset= |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀小虎斑线 | ❌ | ? | 0 | 0 | 2122ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀小米线路 | ❌ | ? | 0 | 0 | 2072ms |  | HTTPError: HTTP Error 404: Not Found |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀王二小线 | ❌ | ? | 0 | 0 | 756ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
-| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀潇洒专线 | ❌ | ? | 0 | 0 | 2035ms |  | HTTPError: HTTP Error 404: |
-| 橘丸-挺好分享多仓 | ✅ | multi | 105 | 3 | 86ms | 0 |  |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🚀小盒子 | ✅ | single | 54 | 1 | 88ms | 0 |  |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🐔肥猫 | ❌ | ? | 0 | 0 | 2370ms |  | HTTPError: HTTP Error 404: Not Found |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🐟 摸 鱼 | ❌ | ? | 0 | 0 | 3665ms |  | ValueError: not a config (head='<!doctype html> <html data-d |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🍯毒盒 | ❌ | ? | 0 | 0 | 1804ms |  | URLError: <urlopen error [Errno -5] No address associated wi |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🍯PG线路 | ❌ | ? | 0 | 0 | 4099ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🍯影视仓 | ❌ | ? | 0 | 0 | 2245ms |  | HTTPError: HTTP Error 401: |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🦆神仙线路 | ❌ | ? | 0 | 0 | 2069ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/🦆俊于 | ✅ | single | 24 | 2 | 445ms | 0 |  |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/😹影视资源 | ❌ | ? | 0 | 0 | 152ms |  | ValueError: not a config (head='<!DOCTYPE html> <html><head> |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/😹玄珠 | ❌ | ? | 0 | 0 | 2603ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/😹吾爱 | ❌ | ? | 0 | 0 | 42131ms |  | URLError: <urlopen error timed out> |
-| &nbsp;&nbsp;橘丸-挺好分享多仓/😹动漫城 | ✅ | single | 27 | 0 | 1828ms | 0 |  |
-| 橘丸-小盒子多仓 | ✅ | multi | 519 | 40 | 284ms | 0 |  |
-| &nbsp;&nbsp;橘丸-小盒子多仓/SVIP📚在线 | ✅ | single | 246 | 20 | 82ms |  |  |
-| &nbsp;&nbsp;橘丸-小盒子多仓/备用📚在线 | ❌ | ? | 0 | 0 | 1809ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
-| &nbsp;&nbsp;橘丸-小盒子多仓/VIP📚在线 | ✅ | single | 246 | 20 | 153ms | 0 |  |
-| &nbsp;&nbsp;橘丸-小盒子多仓/小米📚在线 | ❌ | ? | 0 | 0 | 3133ms |  | URLError: <urlopen error [Errno -3] Temporary failure in nam |
-| &nbsp;&nbsp;橘丸-小盒子多仓/动漫城📚在线 | ✅ | single | 27 | 0 | 638ms | 0 |  |
-| &nbsp;&nbsp;橘丸-小盒子多仓/喵影视📚在线 | ❌ | ? | 0 | 0 | 2215ms |  | HTTPError: HTTP Error 404: Not Found |
-| &nbsp;&nbsp;橘丸-小盒子多仓/小脑斧📚在线 | ❌ | ? | 0 | 0 | 2429ms |  | HTTPError: HTTP Error 401: |
-| &nbsp;&nbsp;橘丸-小盒子多仓/小虎斑📚在线 | ❌ | ? | 0 | 0 | 1424ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
-| &nbsp;&nbsp;橘丸-小盒子多仓/潇洒📚在线 | ❌ | ? | 0 | 0 | 2254ms |  | HTTPError: HTTP Error 404: |
-| &nbsp;&nbsp;橘丸-小盒子多仓/肥猫📚在线 | ❌ | ? | 0 | 0 | 10219ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
-| &nbsp;&nbsp;橘丸-小盒子多仓/欧歌📚在线 | ❌ | ? | 0 | 0 | 4091ms |  | HTTPError: HTTP Error 403: Forbidden |
-| &nbsp;&nbsp;橘丸-小盒子多仓/乐哥📚在线 | ❌ | ? | 0 | 0 | 1827ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
-| 橘丸-DC.txt | ✅ | multi | 106 | 6 | 44ms | 0 |  |
-| &nbsp;&nbsp;橘丸-DC.txt/🚀小盒子 | ❌ | ? | 0 | 0 | 126ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
-| &nbsp;&nbsp;橘丸-DC.txt/饭太硬 | ❌ | ? | 0 | 0 | 726ms |  | ValueError: not a config (head='<!DOCTYPE html> <html> <head |
-| &nbsp;&nbsp;橘丸-DC.txt/肥猫 | ❌ | ? | 0 | 0 | 10268ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
-| &nbsp;&nbsp;橘丸-DC.txt/寳盒 | ✅ | single | 77 | 1 | 45ms |  |  |
-| &nbsp;&nbsp;橘丸-DC.txt/王二小 | ❌ | ? | 0 | 0 | 941ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
-| &nbsp;&nbsp;橘丸-DC.txt/盒子迷 | ✅ | single | 29 | 5 | 283ms |  |  |
-| &nbsp;&nbsp;橘丸-DC.txt/菜妮丝线路 | ❌ | ? | 0 | 0 | 137ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
-| &nbsp;&nbsp;橘丸-DC.txt/巧技 | ❌ | ? | 0 | 0 | 1905ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
-| &nbsp;&nbsp;橘丸-DC.txt/饭太硬2 | ❌ | ? | 0 | 0 | 561ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
-| &nbsp;&nbsp;橘丸-DC.txt/饭太硬3 | ❌ | ? | 0 | 0 | 525ms |  | ValueError: not a config (head='\x00\x10JFIF\x00\x01\x01\x00 |
-| &nbsp;&nbsp;橘丸-DC.txt/饭太硬4 | ❌ | ? | 0 | 0 | 1908ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
-| &nbsp;&nbsp;橘丸-DC.txt/饭太硬5 | ❌ | ? | 0 | 0 | 455ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
-| 挺好分享 | ✅ | single | 246 | 20 | 152ms | 0 |  |
-| 金鱼box接口 | ❌ | ? | 0 | 0 | 41999ms | 1 | URLError: <urlopen error timed out> |
-| 小盒子4K | ✅ | single | 54 | 1 | 88ms | 0 |  |
+| 橘丸-幸福年年 | ✅ | single | 18 | 2 | 391ms | 0 |  |
+| 橘丸-软件小哥 | ✅ | single | 165 | 1 | 1391ms | 0 |  |
+| 橘丸-刺桐娱乐 | ✅ | single | 27 | 0 | 730ms | 0 |  |
+| 橘丸-动漫专属 | ✅ | single | 24 | 2 | 896ms | 0 |  |
+| 橘丸-俊佬在线 | ❌ | ? | 0 | 0 | 46389ms | 16 | URLError: <urlopen error timed out> |
+| 橘丸-短剧频道 | ✅ | single | 88 | 7 | 520ms | 0 |  |
+| 橘丸-宝盒线路2026 | ✅ | single | 46 | 1 | 380ms | 0 |  |
+| 橘丸-夏夏影视 | ✅ | single | 99 | 2 | 455ms | 0 |  |
+| 橘丸-王二小备用 | ✅ | single | 28 | 1 | 191ms | 0 |  |
+| 橘丸-机缘巧盒凯弟1 | ✅ | single | 99 | 2 | 498ms | 0 |  |
+| 橘丸-牛二线路 | ✅ | single | 62 | 10 | 628ms | 0 |  |
+| 橘丸-嗷呜2线 | ✅ | single | 48 | 7 | 1050ms | 0 |  |
+| 橘丸-挺好分享 | ✅ | single | 99 | 2 | 488ms | 0 |  |
+| 橘丸-分享者 | ✅ | single | 53 | 2 | 70ms | 0 |  |
+| 橘丸-bbm.json | ✅ | single | 123 | 1 | 416ms | 0 |  |
+| 橘丸-小盒子多仓（备） | ✅ | multi | 48 | 7 | 1704ms | 0 |  |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/📛挺好分享 | ✅ | single | 48 | 7 | 1066ms | 0 |  |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🍳挺好丨讴歌线路 | ❌ | ? | 0 | 0 | 6152ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🐯小虎斑线路 | ❌ | ? | 0 | 0 | 1647ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀One线路 | ❌ | ? | 0 | 0 | 968ms |  | ValueError: not a config (head='<!-- 997133384717 --> <!DOCT |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀南风线路 | ❌ | ? | 0 | 0 | 3388ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀刘伟线路 | ❌ | ? | 0 | 0 | 4933ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀剪影线路 | ❌ | ? | 0 | 0 | 4661ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀讴歌线路 | ❌ | ? | 0 | 0 | 480ms |  | ValueError: not a config (head='<html> <head> <meta charset= |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀小虎斑线 | ❌ | ? | 0 | 0 | 2450ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀小米线路 | ❌ | ? | 0 | 0 | 1988ms |  | HTTPError: HTTP Error 404: Not Found |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀王二小线 | ❌ | ? | 0 | 0 | 227ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
+| &nbsp;&nbsp;橘丸-小盒子多仓（备）/🚀潇洒专线 | ❌ | ? | 0 | 0 | 2543ms |  | HTTPError: HTTP Error 404: |
+| 橘丸-挺好分享多仓 | ✅ | multi | 105 | 3 | 266ms | 0 |  |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🚀小盒子 | ✅ | single | 54 | 1 | 132ms | 0 |  |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🐔肥猫 | ❌ | ? | 0 | 0 | 2486ms |  | HTTPError: HTTP Error 404: Not Found |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🐟 摸 鱼 | ❌ | ? | 0 | 0 | 632ms |  | ValueError: not a config (head='<!doctype html> <html data-d |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🍯毒盒 | ❌ | ? | 0 | 0 | 2778ms |  | URLError: <urlopen error [Errno -5] No address associated wi |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🍯PG线路 | ❌ | ? | 0 | 0 | 4599ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🍯影视仓 | ❌ | ? | 0 | 0 | 3756ms |  | HTTPError: HTTP Error 401: |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🦆神仙线路 | ❌ | ? | 0 | 0 | 4544ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/🦆俊于 | ✅ | single | 24 | 2 | 877ms | 0 |  |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/😹影视资源 | ❌ | ? | 0 | 0 | 209ms |  | ValueError: not a config (head='<!DOCTYPE html> <html><head> |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/😹玄珠 | ❌ | ? | 0 | 0 | 2557ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/😹吾爱 | ❌ | ? | 0 | 0 | 43252ms |  | URLError: <urlopen error timed out> |
+| &nbsp;&nbsp;橘丸-挺好分享多仓/😹动漫城 | ✅ | single | 27 | 0 | 585ms | 0 |  |
+| 橘丸-小盒子多仓 | ✅ | multi | 519 | 40 | 383ms | 0 |  |
+| &nbsp;&nbsp;橘丸-小盒子多仓/SVIP📚在线 | ✅ | single | 246 | 20 | 106ms |  |  |
+| &nbsp;&nbsp;橘丸-小盒子多仓/备用📚在线 | ❌ | ? | 0 | 0 | 2118ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;橘丸-小盒子多仓/VIP📚在线 | ✅ | single | 246 | 20 | 90ms | 0 |  |
+| &nbsp;&nbsp;橘丸-小盒子多仓/小米📚在线 | ❌ | ? | 0 | 0 | 37484ms |  | URLError: <urlopen error [Errno -3] Temporary failure in nam |
+| &nbsp;&nbsp;橘丸-小盒子多仓/动漫城📚在线 | ✅ | single | 27 | 0 | 740ms | 0 |  |
+| &nbsp;&nbsp;橘丸-小盒子多仓/喵影视📚在线 | ❌ | ? | 0 | 0 | 2145ms |  | HTTPError: HTTP Error 404: Not Found |
+| &nbsp;&nbsp;橘丸-小盒子多仓/小脑斧📚在线 | ❌ | ? | 0 | 0 | 2973ms |  | HTTPError: HTTP Error 401: |
+| &nbsp;&nbsp;橘丸-小盒子多仓/小虎斑📚在线 | ❌ | ? | 0 | 0 | 1706ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
+| &nbsp;&nbsp;橘丸-小盒子多仓/潇洒📚在线 | ❌ | ? | 0 | 0 | 2615ms |  | HTTPError: HTTP Error 404: |
+| &nbsp;&nbsp;橘丸-小盒子多仓/肥猫📚在线 | ❌ | ? | 0 | 0 | 10333ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
+| &nbsp;&nbsp;橘丸-小盒子多仓/欧歌📚在线 | ❌ | ? | 0 | 0 | 4600ms |  | HTTPError: HTTP Error 403: Forbidden |
+| &nbsp;&nbsp;橘丸-小盒子多仓/乐哥📚在线 | ❌ | ? | 0 | 0 | 1941ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| 橘丸-DC.txt | ✅ | multi | 106 | 6 | 62ms | 0 |  |
+| &nbsp;&nbsp;橘丸-DC.txt/🚀小盒子 | ❌ | ? | 0 | 0 | 78ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
+| &nbsp;&nbsp;橘丸-DC.txt/饭太硬 | ❌ | ? | 0 | 0 | 1026ms |  | ValueError: not a config (head='<!DOCTYPE html> <html> <head |
+| &nbsp;&nbsp;橘丸-DC.txt/肥猫 | ❌ | ? | 0 | 0 | 10208ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
+| &nbsp;&nbsp;橘丸-DC.txt/寳盒 | ✅ | single | 77 | 1 | 113ms |  |  |
+| &nbsp;&nbsp;橘丸-DC.txt/王二小 | ❌ | ? | 0 | 0 | 419ms |  | ValueError: not a config (head='<!doctype html> <html lang=" |
+| &nbsp;&nbsp;橘丸-DC.txt/盒子迷 | ✅ | single | 29 | 5 | 667ms |  |  |
+| &nbsp;&nbsp;橘丸-DC.txt/菜妮丝线路 | ❌ | ? | 0 | 0 | 79ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
+| &nbsp;&nbsp;橘丸-DC.txt/巧技 | ❌ | ? | 0 | 0 | 2426ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;橘丸-DC.txt/饭太硬2 | ❌ | ? | 0 | 0 | 936ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
+| &nbsp;&nbsp;橘丸-DC.txt/饭太硬3 | ❌ | ? | 0 | 0 | 951ms |  | ValueError: not a config (head='\x00\x10JFIF\x00\x01\x01\x00 |
+| &nbsp;&nbsp;橘丸-DC.txt/饭太硬4 | ❌ | ? | 0 | 0 | 2783ms |  | URLError: <urlopen error [Errno -2] Name or service not know |
+| &nbsp;&nbsp;橘丸-DC.txt/饭太硬5 | ❌ | ? | 0 | 0 | 1121ms |  | ValueError: not a config (head='<!DOCTYPE html> <html lang=" |
+| 挺好分享 | ✅ | single | 246 | 20 | 94ms | 0 |  |
+| 金鱼box接口 | ✅ | single | 19 | 3 | 669ms | 0 |  |
+| 小盒子4K | ✅ | single | 54 | 1 | 136ms | 0 |  |
 
 ## 已停用（连续失败达到阈值，每 24 小时复检一次）
 
