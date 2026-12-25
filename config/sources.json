@@ -28,10 +28,12 @@
     {
       "name": "橘丸-动漫专属",
       "url": "http://home.jundie.top:81/top98.json",
-      "enabled": true,
+      "enabled": false,
       "sites": 24,
       "from": "juwanhezi",
-      "fails": 4
+      "fails": 5,
+      "disabled_at": "2026-12-26 06:53:17",
+      "disabled_reason": "连续 5 次失败 · URLError: <urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "橘丸-俊佬在线",
@@ -167,7 +169,7 @@
       "url": "http://zhangqun1818.serv00.net/zq/api.json",
       "enabled": true,
       "sites": 19,
-      "fails": 0
+      "fails": 1
     },
     {
       "name": "小盒子4K",
