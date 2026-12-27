@@ -2,14 +2,14 @@
   "sources": [
     {
       "name": "小盒子2027",
-      "url": "http://xhztv.top/4k.json",
+      "url": "http://xhztv.top/4k",
       "kind": "单仓",
       "enabled": true,
-      "sites": 53,
+      "sites": 37,
       "alive": true
     },
     {
-      "name": "小盒子4K",
+      "name": "小盒子4K（新）",
       "url": "http://xhztv.top/xhz",
       "kind": "单仓",
       "enabled": true,
