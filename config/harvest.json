@@ -26,6 +26,14 @@
     },
     {
       "name": "刺桐娱乐",
+      "url": "http://150.158.52.248/tgyg/bbm.json",
+      "kind": "单仓",
+      "enabled": true,
+      "sites": 123,
+      "alive": true
+    },
+    {
+      "name": "幸福年年",
       "url": "http://47.96.82.41:5188/svip/svip.json",
       "kind": "单仓",
       "enabled": true,
@@ -34,22 +42,6 @@
     },
     {
       "name": "软件小哥",
-      "url": "http://150.158.52.248/tgyg/bbm.json",
-      "kind": "单仓",
-      "enabled": true,
-      "sites": 123,
-      "alive": true
-    },
-    {
-      "name": "宝盒线路2026",
-      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
-      "kind": "单仓",
-      "enabled": true,
-      "sites": 28,
-      "alive": true
-    },
-    {
-      "name": "机缘巧盒凯弟1",
       "url": "http://home.jundie.top:81/top98.json",
       "kind": "单仓",
       "enabled": true,
@@ -65,7 +57,23 @@
       "alive": true
     },
     {
+      "name": "动漫专属",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json",
+      "kind": "单仓",
+      "enabled": true,
+      "sites": 46,
+      "alive": true
+    },
+    {
       "name": "短剧频道",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+      "kind": "单仓",
+      "enabled": true,
+      "sites": 28,
+      "alive": true
+    },
+    {
+      "name": "机缘巧盒凯弟1",
       "url": "https://9763.kstore.vip/aowu.json",
       "kind": "单仓",
       "enabled": true,
@@ -74,22 +82,14 @@
     },
     {
       "name": "嗷呜2线",
-      "url": "https://9280.kstore.vip/aiwex.json",
+      "url": "https://szyyds.cn/tv/x.json",
       "kind": "单仓",
       "enabled": true,
-      "sites": 99,
+      "sites": 62,
       "alive": true
     },
     {
-      "name": "王二小备用",
-      "url": "https://11405.kstore.space/xiaye/qk4k.json",
-      "kind": "单仓",
-      "enabled": true,
-      "sites": 46,
-      "alive": true
-    },
-    {
-      "name": "嗷呜备用",
+      "name": "小马线路",
       "url": "https://ztha.top/TVBox/thdjk.json",
       "kind": "单仓",
       "enabled": true,
@@ -97,11 +97,11 @@
       "alive": true
     },
     {
-      "name": "挺好分享",
-      "url": "https://szyyds.cn/tv/x.json",
+      "name": "宝盒线路2026",
+      "url": "https://jiekou.netlify.app/svip.json",
       "kind": "单仓",
       "enabled": true,
-      "sites": 62,
+      "sites": 246,
       "alive": true
     },
     {
